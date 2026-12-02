@@ -33,7 +33,7 @@ export function SuiteNetwork() {
           .filter((app) => app.page && POS[app.id])
           .map((app) => (
             <clipPath key={app.id} id={`net-clip-${app.id}`}>
-              <circle cx={POS[app.id]!.x} cy={POS[app.id]!.y} r={app.id === "cellar" ? 40 : 46} />
+              <circle cx={POS[app.id]!.x} cy={POS[app.id]!.y} r={46} />
             </clipPath>
           ))}
       </defs>
@@ -92,10 +92,10 @@ export function SuiteNetwork() {
                 {app.icon && (
                   <image
                     href={app.icon}
-                    x={p.x - (app.id === "cellar" ? 40 : 46)}
-                    y={p.y - (app.id === "cellar" ? 40 : 46)}
-                    width={app.id === "cellar" ? 80 : 92}
-                    height={app.id === "cellar" ? 80 : 92}
+                    x={p.x - (46)}
+                    y={p.y - (46)}
+                    width={92}
+                    height={92}
                     clipPath={`url(#net-clip-${app.id})`}
                   />
                 )}

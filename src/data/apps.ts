@@ -1,4 +1,4 @@
-import cellarIcon from "@/assets/cellar_icon.png";
+import cellarIcon from "@/assets/cellar_icon.webp";
 import reactalisIcon from "@/assets/reactalis_icon.svg";
 import anovalisIcon from "@/assets/anovalis_icon.svg";
 
