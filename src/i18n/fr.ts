@@ -19,8 +19,6 @@ const fr = {
   nav: {
     home: "Accueil",
     solutions: "Nos solutions",
-    allSolutions: "Voir toutes nos solutions",
-    softwareMenu: "Nos logiciels",
     vision: "Notre vision",
     support: "Support",
     contact: "Contact",
@@ -46,23 +44,55 @@ const fr = {
       domain: "Cryoconservation et lignées cellulaires",
       description:
         "Le registre des cuves d'azote et congélateurs : chaque cellule, échantillon ou réactif localisé à la position près, avec son historique.",
+      points: ["Cuves d'azote et congélateurs reproduits à la position près", "Historique complet de chaque échantillon", "Un seul fichier, les données sur le serveur du laboratoire"],
+      now: "Testé en conditions réelles dans un laboratoire de recherche.",
+      next: "Une première version diffusée à d'autres laboratoires.",
     },
     reactalis: {
       domain: "Réactifs et consommables",
       description: "Les réactifs et consommables du laboratoire : lots, dates de péremption, zones de rangement et alertes avant la rupture.",
+      points: ["Lots, péremptions et zones L0, L1, L2…", "Alertes avant la rupture de stock", "Le lot qui périme le premier sort le premier"],
+      now: "Un premier prototype fonctionne : produits, lots, mouvements et alertes.",
+      next: "Des essais en laboratoire.",
     },
     anovalis: {
       domain: "Statistiques pour la biologie",
       description: "Choisir le bon test, vérifier ses conditions, puis préparer la figure, la légende et le paragraphe Méthodes.",
+      points: ["Le test adapté à vos données, expliqué", "Conditions d'application vérifiées", "Figure, légende et paragraphe Méthodes"],
+      now: "Le cahier des charges est rédigé.",
+      next: "Un prototype pour valider le moteur de calcul.",
     },
     equip: {
       domain: "Équipements et maintenance",
       description: "Recenser les appareils du laboratoire, planifier les maintenances et garder leur historique.",
+      points: ["Numéro de série, marque et modèle de chaque appareil", "Maintenances et contrôles qualité planifiés", "Historique et respect des normes"],
+      now: "Les besoins sont recensés.",
+      next: "Rédiger le cahier des charges.",
     },
     data: {
       domain: "Données scientifiques",
       description: "Réunir, suivre et valoriser les données produites par le laboratoire.",
+      points: ["Données reliées aux échantillons par un simple code", "Accès protégé et droits par utilisateur", "Cadre réglementaire étudié dès la conception"],
+      now: "Le besoin est identifié, le cadre réglementaire est à l'étude.",
+      next: "Valider la réglementation avant toute conception.",
     },
+  },
+  progress: {
+    "title": "Où en sont nos logiciels.",
+    "lead": "Chaque logiciel avance à son rythme, de l'idée à la diffusion. Voici l'état de la suite aujourd'hui.",
+    "stages": [
+      "Idée",
+      "Conception",
+      "Prototype",
+      "Tests en laboratoire",
+      "Disponible"
+    ],
+    "caption": "Avancement de chaque logiciel CYTOVEX, de l'idée à la diffusion",
+    "stage": "Étape",
+    "now": "Aujourd'hui",
+    "next": "Prochaine étape",
+    "notify": "Être tenu informé",
+    "seeAll": "Voir tous nos logiciels"
   },
   network: {
     title: "CYTOVEX au centre, relié à ses logiciels : CELLAR, RÉACTALIS et ANOVALIS, puis EQUIP et DATA en préparation.",
@@ -124,8 +154,8 @@ const fr = {
   },
   solutions: {
     kicker: "Nos solutions",
-    title: "Un logiciel par besoin du laboratoire.",
-    lead: "CYTOVEX est la marque mère. Chaque logiciel a son nom et sa fonction, et tous partagent la même ergonomie.",
+    title: "Tous nos logiciels, et où ils en sont.",
+    lead: "CYTOVEX est la marque mère. Chaque logiciel répond à un besoin du laboratoire, partage la même ergonomie et avance à son rythme.",
     discover: "Découvrir",
     workingNames: "EQUIP et DATA sont des noms de travail, susceptibles d'évoluer.",
     commonTitle: "Un socle commun à tous les logiciels.",
