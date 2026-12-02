@@ -17,8 +17,6 @@ const en: Messages = {
   nav: {
     home: "Home",
     solutions: "Our solutions",
-    allSolutions: "See all our solutions",
-    softwareMenu: "Our software",
     vision: "Our vision",
     support: "Support",
     contact: "Contact",
@@ -44,23 +42,55 @@ const en: Messages = {
       domain: "Cryopreservation and cell lines",
       description:
         "The register for liquid nitrogen tanks and freezers: every cell, sample or reagent located to the exact position, with its full history.",
+      points: ["Nitrogen tanks and freezers mapped down to the position", "Full history of every sample", "A single file, data on the lab's own server"],
+      now: "Being tested in real conditions in a research lab.",
+      next: "A first version released to other labs.",
     },
     reactalis: {
       domain: "Reagents and consumables",
       description: "Your lab's reagents and consumables: batches, expiry dates, storage zones and alerts before you run out.",
+      points: ["Batches, expiry dates and zones L0, L1, L2…", "Alerts before you run out", "First to expire, first out"],
+      now: "A first prototype works: products, batches, movements and alerts.",
+      next: "Lab trials.",
     },
     anovalis: {
       domain: "Statistics for biology",
       description: "Choose the right test, check its assumptions, then prepare the figure, the legend and the Methods paragraph.",
+      points: ["The right test for your data, explained", "Assumptions checked", "Figure, legend and Methods paragraph"],
+      now: "The specifications are written.",
+      next: "A prototype to validate the calculation engine.",
     },
     equip: {
       domain: "Equipment and maintenance",
       description: "List the lab's instruments, schedule maintenance and keep their history.",
+      points: ["Serial number, brand and model of every instrument", "Scheduled maintenance and quality checks", "History and compliance with standards"],
+      now: "Needs have been gathered.",
+      next: "Write the specifications.",
     },
     data: {
       domain: "Scientific data",
       description: "Bring together, track and make the most of the data your lab produces.",
+      points: ["Data linked to samples by a simple code", "Protected access and per-user permissions", "Regulatory framework studied from the start"],
+      now: "The need is identified; the regulatory framework is under review.",
+      next: "Validate the regulations before any design work.",
     },
+  },
+  progress: {
+    "title": "Where our software stands.",
+    "lead": "Each product moves at its own pace, from idea to release. Here is where the suite stands today.",
+    "stages": [
+      "Idea",
+      "Design",
+      "Prototype",
+      "Lab testing",
+      "Available"
+    ],
+    "caption": "Progress of each CYTOVEX product, from idea to release",
+    "stage": "Stage",
+    "now": "Today",
+    "next": "Next step",
+    "notify": "Keep me informed",
+    "seeAll": "See all our software"
   },
   network: {
     title: "CYTOVEX at the centre, linked to its software: CELLAR, RÉACTALIS and ANOVALIS, then EQUIP and DATA in development.",
@@ -122,8 +152,8 @@ const en: Messages = {
   },
   solutions: {
     kicker: "Our solutions",
-    title: "One piece of software for each lab need.",
-    lead: "CYTOVEX is the parent brand. Each product has its own name and purpose, and they all share the same user experience.",
+    title: "All our software, and where each one stands.",
+    lead: "CYTOVEX is the parent brand. Each product meets a lab need, shares the same user experience and moves at its own pace.",
     discover: "Discover",
     workingNames: "EQUIP and DATA are working names and may change.",
     commonTitle: "A common foundation for every product.",

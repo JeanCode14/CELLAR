@@ -17,8 +17,6 @@ const it: Messages = {
   nav: {
     home: "Home",
     solutions: "Le nostre soluzioni",
-    allSolutions: "Vedi tutte le nostre soluzioni",
-    softwareMenu: "I nostri software",
     vision: "La nostra visione",
     support: "Assistenza",
     contact: "Contatti",
@@ -44,23 +42,55 @@ const it: Messages = {
       domain: "Crioconservazione e linee cellulari",
       description:
         "Il registro dei contenitori di azoto e dei congelatori: ogni cellula, campione o reagente localizzato nella posizione esatta, con la sua storia.",
+      points: ["Contenitori di azoto e congelatori riprodotti fino alla posizione", "Storico completo di ogni campione", "Un solo file, i dati sul server del laboratorio"],
+      now: "In test in condizioni reali in un laboratorio di ricerca.",
+      next: "Una prima versione distribuita ad altri laboratori.",
     },
     reactalis: {
       domain: "Reagenti e materiali di consumo",
       description: "I reagenti e i materiali di consumo del laboratorio: lotti, date di scadenza, zone di stoccaggio e avvisi prima dell'esaurimento.",
+      points: ["Lotti, scadenze e zone L0, L1, L2…", "Avvisi prima dell'esaurimento", "Il primo a scadere esce per primo"],
+      now: "Un primo prototipo funziona: prodotti, lotti, movimenti e avvisi.",
+      next: "Test in laboratorio.",
     },
     anovalis: {
       domain: "Statistica per la biologia",
       description: "Scegliere il test giusto, verificarne le condizioni e preparare la figura, la didascalia e il paragrafo Metodi.",
+      points: ["Il test adatto ai tuoi dati, spiegato", "Condizioni di applicazione verificate", "Figura, didascalia e paragrafo Metodi"],
+      now: "Il capitolato è scritto.",
+      next: "Un prototipo per convalidare il motore di calcolo.",
     },
     equip: {
       domain: "Strumenti e manutenzione",
       description: "Censire gli strumenti del laboratorio, pianificare la manutenzione e conservarne la storia.",
+      points: ["Numero di serie, marca e modello di ogni strumento", "Manutenzioni e controlli qualità pianificati", "Storico e conformità alle norme"],
+      now: "Le esigenze sono state raccolte.",
+      next: "Scrivere il capitolato.",
     },
     data: {
       domain: "Dati scientifici",
       description: "Riunire, seguire e valorizzare i dati prodotti dal laboratorio.",
+      points: ["Dati collegati ai campioni tramite un semplice codice", "Accesso protetto e permessi per utente", "Quadro normativo studiato fin dalla progettazione"],
+      now: "L'esigenza è individuata, il quadro normativo è in esame.",
+      next: "Verificare la normativa prima di qualsiasi progettazione.",
     },
+  },
+  progress: {
+    "title": "A che punto sono i nostri software.",
+    "lead": "Ogni software avanza al suo ritmo, dall'idea alla diffusione. Ecco lo stato della suite oggi.",
+    "stages": [
+      "Idea",
+      "Progettazione",
+      "Prototipo",
+      "Test in laboratorio",
+      "Disponibile"
+    ],
+    "caption": "Avanzamento di ogni software CYTOVEX, dall'idea alla diffusione",
+    "stage": "Fase",
+    "now": "Oggi",
+    "next": "Prossimo passo",
+    "notify": "Tienimi informato",
+    "seeAll": "Vedi tutti i nostri software"
   },
   network: {
     title: "CYTOVEX al centro, collegato ai suoi software: CELLAR, RÉACTALIS e ANOVALIS, poi EQUIP e DATA in preparazione.",
@@ -122,8 +152,8 @@ const it: Messages = {
   },
   solutions: {
     kicker: "Le nostre soluzioni",
-    title: "Un software per ogni esigenza del laboratorio.",
-    lead: "CYTOVEX è il marchio madre. Ogni software ha il suo nome e la sua funzione, e tutti condividono la stessa ergonomia.",
+    title: "Tutti i nostri software, e a che punto sono.",
+    lead: "CYTOVEX è il marchio madre. Ogni software risponde a un'esigenza del laboratorio, condivide la stessa ergonomia e avanza al suo ritmo.",
     discover: "Scopri",
     workingNames: "EQUIP e DATA sono nomi provvisori, soggetti a modifiche.",
     commonTitle: "Una base comune a tutti i software.",

@@ -15,6 +15,8 @@ export interface SuiteApp {
   /** Couleur de texte lisible sur fond clair (variable CSS, adaptée au mode sombre). */
   accent: string;
   icon?: string;
+  /** Étape d'avancement sur l'échelle commune : 0 idée, 1 conception, 2 prototype, 3 tests en laboratoire, 4 disponible. */
+  stage: 0 | 1 | 2 | 3 | 4;
   /** Page de présentation du logiciel sur le site, quand elle existe. */
   page?: AppPage;
 }
@@ -25,9 +27,9 @@ export interface SuiteApp {
  * Couleurs : turquoise pour RÉACTALIS, violet #6C4FC1 pour ANOVALIS, orange réservé à DATA.
  */
 export const suiteApps: SuiteApp[] = [
-  { id: "cellar", name: "CELLAR", status: "test", color: "#6aa8de", accent: "var(--color-science)", icon: cellarIcon, page: "/cellar" },
-  { id: "reactalis", name: "RÉACTALIS", status: "prototype", color: "#25b7a5", accent: "var(--color-reactalis)", icon: reactalisIcon, page: "/reactalis" },
-  { id: "anovalis", name: "ANOVALIS", status: "conception", color: "#a592e8", accent: "var(--color-anovalis)", icon: anovalisIcon, page: "/anovalis" },
-  { id: "equip", name: "EQUIP", status: "preparation", color: "#7a8fd6", accent: "#7a8fd6" },
-  { id: "data", name: "DATA", status: "preparation", color: "#e08a2e", accent: "#e08a2e" },
+  { id: "cellar", name: "CELLAR", status: "test", color: "#6aa8de", accent: "var(--color-science)", icon: cellarIcon, stage: 3, page: "/cellar" },
+  { id: "reactalis", name: "RÉACTALIS", status: "prototype", color: "#25b7a5", accent: "var(--color-reactalis)", icon: reactalisIcon, stage: 2, page: "/reactalis" },
+  { id: "anovalis", name: "ANOVALIS", status: "conception", color: "#a592e8", accent: "var(--color-anovalis)", icon: anovalisIcon, stage: 1, page: "/anovalis" },
+  { id: "equip", name: "EQUIP", status: "preparation", color: "#7a8fd6", accent: "#7a8fd6", stage: 0 },
+  { id: "data", name: "DATA", status: "preparation", color: "#e08a2e", accent: "#e08a2e", stage: 0 },
 ];

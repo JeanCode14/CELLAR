@@ -17,8 +17,6 @@ const de: Messages = {
   nav: {
     home: "Startseite",
     solutions: "Unsere Lösungen",
-    allSolutions: "Alle Lösungen ansehen",
-    softwareMenu: "Unsere Software",
     vision: "Unsere Vision",
     support: "Support",
     contact: "Kontakt",
@@ -44,23 +42,55 @@ const de: Messages = {
       domain: "Kryokonservierung und Zelllinien",
       description:
         "Das Register für Flüssigstickstofftanks und Gefrierschränke: jede Zelle, jede Probe und jedes Reagenz auf die Position genau lokalisiert, mit vollständiger Historie.",
+      points: ["Stickstofftanks und Gefriergeräte bis auf die Position abgebildet", "Vollständige Historie jeder Probe", "Eine einzige Datei, die Daten auf dem Laborserver"],
+      now: "Wird unter realen Bedingungen in einem Forschungslabor getestet.",
+      next: "Eine erste Version für weitere Labore.",
     },
     reactalis: {
       domain: "Reagenzien und Verbrauchsmaterial",
       description: "Die Reagenzien und Verbrauchsmaterialien des Labors: Chargen, Verfallsdaten, Lagerzonen und Warnungen, bevor etwas ausgeht.",
+      points: ["Chargen, Verfallsdaten und Zonen L0, L1, L2…", "Warnungen, bevor etwas ausgeht", "Was zuerst verfällt, geht zuerst raus"],
+      now: "Ein erster Prototyp funktioniert: Produkte, Chargen, Bewegungen und Warnungen.",
+      next: "Tests im Labor.",
     },
     anovalis: {
       domain: "Statistik für die Biologie",
       description: "Den richtigen Test wählen, seine Voraussetzungen prüfen und Abbildung, Legende und Methodenteil vorbereiten.",
+      points: ["Der passende Test für Ihre Daten, erklärt", "Geprüfte Voraussetzungen", "Abbildung, Legende und Methodenteil"],
+      now: "Das Lastenheft ist geschrieben.",
+      next: "Ein Prototyp zur Validierung der Rechen-Engine.",
     },
     equip: {
       domain: "Geräte und Wartung",
       description: "Die Laborgeräte erfassen, Wartungen planen und ihre Historie aufbewahren.",
+      points: ["Seriennummer, Marke und Modell jedes Geräts", "Geplante Wartungen und Qualitätskontrollen", "Historie und Einhaltung von Normen"],
+      now: "Der Bedarf ist erfasst.",
+      next: "Das Lastenheft schreiben.",
     },
     data: {
       domain: "Wissenschaftliche Daten",
       description: "Die im Labor erzeugten Daten zusammenführen, verfolgen und nutzbar machen.",
+      points: ["Daten über einen einfachen Code mit den Proben verknüpft", "Geschützter Zugang und Rechte pro Person", "Rechtlicher Rahmen von Anfang an geprüft"],
+      now: "Der Bedarf ist erkannt, der rechtliche Rahmen wird geprüft.",
+      next: "Die Vorschriften vor jeder Konzeption klären.",
     },
+  },
+  progress: {
+    "title": "Wo unsere Software steht.",
+    "lead": "Jedes Programm entwickelt sich in seinem eigenen Tempo, von der Idee bis zur Veröffentlichung. Hier der aktuelle Stand der Suite.",
+    "stages": [
+      "Idee",
+      "Konzeption",
+      "Prototyp",
+      "Tests im Labor",
+      "Verfügbar"
+    ],
+    "caption": "Fortschritt jeder CYTOVEX-Software, von der Idee bis zur Veröffentlichung",
+    "stage": "Phase",
+    "now": "Heute",
+    "next": "Nächster Schritt",
+    "notify": "Auf dem Laufenden bleiben",
+    "seeAll": "Alle Programme ansehen"
   },
   network: {
     title: "CYTOVEX im Zentrum, verbunden mit seiner Software: CELLAR, RÉACTALIS und ANOVALIS, dann EQUIP und DATA in Vorbereitung.",
@@ -122,8 +152,8 @@ const de: Messages = {
   },
   solutions: {
     kicker: "Unsere Lösungen",
-    title: "Eine Software für jeden Laborbedarf.",
-    lead: "CYTOVEX ist die Dachmarke. Jede Software hat ihren eigenen Namen und Zweck, und alle teilen dieselbe Bedienung.",
+    title: "Unsere gesamte Software und ihr aktueller Stand.",
+    lead: "CYTOVEX ist die Dachmarke. Jedes Programm erfüllt einen Bedarf des Labors, teilt dieselbe Bedienung und entwickelt sich in seinem eigenen Tempo.",
     discover: "Entdecken",
     workingNames: "EQUIP und DATA sind Arbeitstitel und können sich noch ändern.",
     commonTitle: "Eine gemeinsame Basis für jede Software.",

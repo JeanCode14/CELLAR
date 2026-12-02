@@ -17,8 +17,6 @@ const es: Messages = {
   nav: {
     home: "Inicio",
     solutions: "Nuestras soluciones",
-    allSolutions: "Ver todas nuestras soluciones",
-    softwareMenu: "Nuestros programas",
     vision: "Nuestra visión",
     support: "Soporte",
     contact: "Contacto",
@@ -44,23 +42,55 @@ const es: Messages = {
       domain: "Criopreservación y líneas celulares",
       description:
         "El registro de los tanques de nitrógeno y congeladores: cada célula, muestra o reactivo localizado en su posición exacta, con su historial.",
+      points: ["Tanques de nitrógeno y congeladores representados hasta la posición", "Historial completo de cada muestra", "Un solo archivo, los datos en el servidor del laboratorio"],
+      now: "En pruebas en condiciones reales en un laboratorio de investigación.",
+      next: "Una primera versión distribuida a otros laboratorios.",
     },
     reactalis: {
       domain: "Reactivos y consumibles",
       description: "Los reactivos y consumibles del laboratorio: lotes, fechas de caducidad, zonas de almacenamiento y alertas antes de la rotura de stock.",
+      points: ["Lotes, caducidades y zonas L0, L1, L2…", "Alertas antes de la rotura de stock", "Lo primero que caduca, sale primero"],
+      now: "Un primer prototipo funciona: productos, lotes, movimientos y alertas.",
+      next: "Pruebas en laboratorio.",
     },
     anovalis: {
       domain: "Estadística para la biología",
       description: "Elegir la prueba adecuada, comprobar sus condiciones y preparar la figura, la leyenda y el párrafo de Métodos.",
+      points: ["La prueba adecuada para sus datos, explicada", "Condiciones de aplicación comprobadas", "Figura, leyenda y párrafo de Métodos"],
+      now: "El pliego de condiciones está redactado.",
+      next: "Un prototipo para validar el motor de cálculo.",
     },
     equip: {
       domain: "Equipos y mantenimiento",
       description: "Inventariar los equipos del laboratorio, planificar su mantenimiento y conservar su historial.",
+      points: ["Número de serie, marca y modelo de cada equipo", "Mantenimientos y controles de calidad planificados", "Historial y cumplimiento de normas"],
+      now: "Las necesidades están recopiladas.",
+      next: "Redactar el pliego de condiciones.",
     },
     data: {
       domain: "Datos científicos",
       description: "Reunir, seguir y valorizar los datos que produce el laboratorio.",
+      points: ["Datos vinculados a las muestras mediante un simple código", "Acceso protegido y permisos por usuario", "Marco normativo estudiado desde el diseño"],
+      now: "La necesidad está identificada; el marco normativo está en estudio.",
+      next: "Validar la normativa antes de cualquier diseño.",
     },
+  },
+  progress: {
+    "title": "En qué punto están nuestros programas.",
+    "lead": "Cada programa avanza a su ritmo, de la idea a la difusión. Este es el estado de la suite hoy.",
+    "stages": [
+      "Idea",
+      "Diseño",
+      "Prototipo",
+      "Pruebas en laboratorio",
+      "Disponible"
+    ],
+    "caption": "Avance de cada programa CYTOVEX, de la idea a la difusión",
+    "stage": "Etapa",
+    "now": "Hoy",
+    "next": "Próximo paso",
+    "notify": "Mantenerme informado",
+    "seeAll": "Ver todos nuestros programas"
   },
   network: {
     title: "CYTOVEX en el centro, conectado a sus programas: CELLAR, RÉACTALIS y ANOVALIS, y después EQUIP y DATA en preparación.",
@@ -122,8 +152,8 @@ const es: Messages = {
   },
   solutions: {
     kicker: "Nuestras soluciones",
-    title: "Un programa para cada necesidad del laboratorio.",
-    lead: "CYTOVEX es la marca madre. Cada programa tiene su nombre y su función, y todos comparten la misma ergonomía.",
+    title: "Todos nuestros programas y su estado actual.",
+    lead: "CYTOVEX es la marca matriz. Cada programa responde a una necesidad del laboratorio, comparte la misma ergonomía y avanza a su ritmo.",
     discover: "Descubrir",
     workingNames: "EQUIP y DATA son nombres provisionales que pueden cambiar.",
     commonTitle: "Una base común para todos los programas.",
