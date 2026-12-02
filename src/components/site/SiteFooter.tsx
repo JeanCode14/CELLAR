@@ -19,8 +19,8 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2.5 text-sm">
             {suiteApps.map((app) => (
               <li key={app.id}>
-                {app.id === "cellar" ? (
-                  <Link to="/cellar" className="hover:text-white">
+                {app.page ? (
+                  <Link to={app.page} className="hover:text-white">
                     {app.name}
                   </Link>
                 ) : (

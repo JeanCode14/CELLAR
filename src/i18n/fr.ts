@@ -7,12 +7,14 @@ const fr = {
     "/": "CYTOVEX — Science, engineered digitally.",
     "/solutions": "Nos solutions — CYTOVEX",
     "/cellar": "CELLAR — Cryoconservation et lignées cellulaires | CYTOVEX",
+    "/reactalis": "RÉACTALIS — Réactifs et consommables | CYTOVEX",
+    "/anovalis": "ANOVALIS — Statistiques pour la biologie | CYTOVEX",
     "/vision": "Notre vision — CYTOVEX",
     "/support": "Support — CYTOVEX",
     "/contact": "Contact — CYTOVEX",
     "/mentions-legales": "Mentions légales — CYTOVEX",
     "/confidentialite": "Politique de confidentialité — CYTOVEX",
-    description: "CYTOVEX, éditeur de solutions logicielles pour les sciences du vivant. Premier logiciel : CELLAR.",
+    description: "CYTOVEX, éditeur de solutions logicielles pour les sciences du vivant. Logiciels : CELLAR, RÉACTALIS et ANOVALIS.",
   },
   nav: {
     home: "Accueil",
@@ -35,6 +37,8 @@ const fr = {
     test: "En phase de test",
     disponible: "Disponible",
     preparation: "En préparation",
+    prototype: "Premier prototype",
+    conception: "En conception",
   },
   apps: {
     cellar: {
@@ -42,9 +46,13 @@ const fr = {
       description:
         "Le registre des cuves d'azote et congélateurs : chaque cellule, échantillon ou réactif localisé à la position près, avec son historique.",
     },
-    stock: {
-      domain: "Stocks et consommables",
-      description: "Suivre les quantités, les lots et les dates de péremption, et anticiper les commandes.",
+    reactalis: {
+      domain: "Réactifs et consommables",
+      description: "Les réactifs et consommables du laboratoire : lots, dates de péremption, zones de rangement et alertes avant la rupture.",
+    },
+    anovalis: {
+      domain: "Statistiques pour la biologie",
+      description: "Choisir le bon test, vérifier ses conditions, puis préparer la figure, la légende et le paragraphe Méthodes.",
     },
     equip: {
       domain: "Équipements et maintenance",
@@ -56,7 +64,7 @@ const fr = {
     },
   },
   network: {
-    title: "CYTOVEX au centre, relié à ses logiciels : CELLAR, puis STOCK, EQUIP et DATA en préparation.",
+    title: "CYTOVEX au centre, relié à ses logiciels : CELLAR, RÉACTALIS et ANOVALIS, puis EQUIP et DATA en préparation.",
     discover: "Découvrir",
   },
   marquee: [
@@ -69,6 +77,7 @@ const fr = {
     "Équipements",
     "Données scientifiques",
     "Traçabilité",
+    "Statistiques",
   ],
   footer: {
     tagline: "Éditeur de solutions logicielles pour les sciences du vivant.",
@@ -98,7 +107,7 @@ const fr = {
       "Dans beaucoup de laboratoires, les échantillons, les stocks et les équipements se gèrent encore avec des cahiers et des tableurs. Les informations se perdent, la traçabilité dépend de la mémoire de l'équipe.",
     about2:
       "CYTOVEX conçoit des outils qui simplifient ces tâches, renforcent la traçabilité et facilitent le travail des chercheurs, des techniciens et des responsables de laboratoire.",
-    rangeTitle: "Un premier logiciel, une gamme en construction.",
+    rangeTitle: "Une gamme qui se construit, logiciel par logiciel.",
     rangeAll: "Voir toutes les solutions",
     seeCellar: "Voir CELLAR",
     valuesTitle: "Ce qui guide nos logiciels.",
@@ -116,8 +125,8 @@ const fr = {
     kicker: "Nos solutions",
     title: "Un logiciel par besoin du laboratoire.",
     lead: "CYTOVEX est la marque mère. Chaque logiciel a son nom et sa fonction, et tous partagent la même ergonomie.",
-    discoverCellar: "Découvrir CELLAR",
-    workingNames: "STOCK, EQUIP et DATA sont des noms de travail, susceptibles d'évoluer.",
+    discover: "Découvrir",
+    workingNames: "EQUIP et DATA sont des noms de travail, susceptibles d'évoluer.",
     commonTitle: "Un socle commun à tous les logiciels.",
     common: [
       { title: "Une navigation commune", text: "Qui sait utiliser CELLAR retrouve ses repères dans les logiciels suivants." },
@@ -188,6 +197,302 @@ const fr = {
     roadmap: ["Conception", "Développement", "Phase de test en laboratoire", "Commercialisation"],
     roadmapState: { done: "Terminé", current: "En cours", next: "À venir" },
   },
+  reactalis: {
+    "kicker": "Le logiciel CYTOVEX des stocks",
+    "title1": "Chaque réactif, ",
+    "titleAccent": "suivi",
+    "title2": " de la réception à la dernière goutte.",
+    "lead": "RÉACTALIS gère les réactifs et consommables du laboratoire : produits, lots, dates de péremption, zones de rangement et mouvements, avec une alerte avant la rupture.",
+    "seeDemo": "Voir la démonstration",
+    "symbolAlt": "Symbole RÉACTALIS : un erlenmeyer entouré d'une orbite",
+    "chipExpiry": "Péremption proche",
+    "chipZone": "Zone du laboratoire",
+    "problemTitle": "Un stock ne devrait jamais se découvrir vide.",
+    "problemLead": "Commandes passées trop tard, lots périmés au fond d'un réfrigérateur : le suivi repose souvent sur un tableur que personne ne tient à jour.",
+    "problems": [
+      {
+        "title": "Des ruptures imprévues",
+        "text": "Le dernier flacon de milieu part un vendredi soir, et la manip du lundi tombe à l'eau."
+      },
+      {
+        "title": "Des lots oubliés",
+        "text": "Un réactif périmé dort au fond du réfrigérateur pendant qu'un lot neuf est déjà ouvert."
+      },
+      {
+        "title": "Un stock introuvable",
+        "text": "Personne ne sait dans quelle zone ni sur quelle étagère se trouve le carton."
+      }
+    ],
+    "flowTitle": "De la réception à la sortie, en cinq étapes.",
+    "flowLead": "RÉACTALIS suit le parcours réel d'un produit dans le laboratoire.",
+    "flow": [
+      {
+        "title": "Produit",
+        "text": "Référence interne, fournisseur, unité et seuil d'alerte"
+      },
+      {
+        "title": "Lot",
+        "text": "Numéro de lot, quantité reçue et date de péremption"
+      },
+      {
+        "title": "Zone",
+        "text": "Zones L0, L1, L2… et emplacement précis"
+      },
+      {
+        "title": "Mouvement",
+        "text": "Entrée, sortie, inventaire ou déplacement, à votre nom"
+      },
+      {
+        "title": "Alerte",
+        "text": "Stock bas et péremptions proches au tableau de bord"
+      }
+    ],
+    "demoTitle": "Le lot qui périme le premier sort le premier.",
+    "demoLead": "Voici un extrait du tableau de bord, avec des données d'exemple. Enregistrez une sortie : RÉACTALIS prend toujours le lot qui périme le plus tôt, et prévient quand le stock passe sous son seuil.",
+    "demo": {
+      "caption": "Démonstration de RÉACTALIS avec des données d'exemple",
+      "kpis": [
+        "références",
+        "lots en stock",
+        "à commander",
+        "péremptions à 30 jours"
+      ],
+      "product": "Produit",
+      "lot": "Lot utilisé en premier",
+      "expiry": "Péremption",
+      "stock": "Stock",
+      "zone": "Zone",
+      "out": "Sortie",
+      "reset": "Réinitialiser",
+      "inStock": "En stock",
+      "toOrder": "À commander",
+      "outOfStock": "Rupture",
+      "inDays": "J-{n}",
+      "noExpiry": "Sans péremption",
+      "threshold": "seuil {n}",
+      "hint": "Cliquez sur « Sortie » pour consommer une unité.",
+      "logged": "Sortie enregistrée : 1 {unit} de {product}, lot {lot}.",
+      "units": [
+        "flacon",
+        "flacon",
+        "flacon",
+        "boîte"
+      ],
+      "products": [
+        "Trypsine-EDTA 0,25 %",
+        "Milieu DMEM 4,5 g/L",
+        "Sérum de veau fœtal",
+        "Cônes 200 µL à filtre"
+      ]
+    },
+    "featuresTitle": "Pensé pour la paillasse, pas pour la comptabilité.",
+    "features": [
+      {
+        "title": "Premier périmé, premier sorti",
+        "text": "À chaque sortie, le lot qui périme le plus tôt est proposé en premier."
+      },
+      {
+        "title": "Alertes de stock bas",
+        "text": "Un seuil par produit : RÉACTALIS signale ce qu'il faut commander."
+      },
+      {
+        "title": "Péremptions surveillées",
+        "text": "Les lots proches de leur date apparaissent avant qu'il ne soit trop tard."
+      },
+      {
+        "title": "Zones communes à la suite",
+        "text": "Les codes de zone L0, L1, L2… sont partagés par les logiciels CYTOVEX."
+      },
+      {
+        "title": "Historique complet",
+        "text": "Chaque entrée, sortie et correction d'inventaire est datée et nominative."
+      },
+      {
+        "title": "Rien à installer",
+        "text": "Un seul fichier, les données dans un dossier partagé du laboratoire et une sauvegarde par jour."
+      }
+    ],
+    "compareCaption": "Comparaison entre un tableur et RÉACTALIS",
+    "compareNeed": "Ce dont le laboratoire a besoin",
+    "compareOld": "Tableur",
+    "compareRows": [
+      "Alerte avant la rupture",
+      "Suivi des lots et des péremptions",
+      "Lot à utiliser en premier",
+      "Historique daté des mouvements",
+      "Stock partagé par l'équipe"
+    ],
+    "loaderTitle": "L'écran de démarrage de RÉACTALIS.",
+    "loaderLead": "Pendant que l'application lit le catalogue et calcule les alertes, l'erlenmeyer se remplit et son orbite se referme.",
+    "loaderHint": "Utilisez « Rejouer » pour revoir l'animation.",
+    "loaderFrame": "Écran de démarrage animé de RÉACTALIS",
+    "roadmapTitle": "Où en est RÉACTALIS.",
+    "roadmapLead": "Un premier prototype fonctionne déjà : produits, lots, zones, mouvements et alertes. Il sera testé en laboratoire avant sa commercialisation.",
+    "roadmapCta": "Participer aux essais",
+    "roadmap": [
+      "Conception",
+      "Premier prototype",
+      "Phase de test en laboratoire",
+      "Commercialisation"
+    ]
+  },
+  anovalis: {
+    "kicker": "Le logiciel CYTOVEX des statistiques",
+    "title1": "Le bon test statistique, ",
+    "titleAccent": "expliqué",
+    "title2": " et prêt à publier.",
+    "lead": "ANOVALIS est un assistant statistique pour les biologistes : il aide à choisir le test adapté à vos données, vérifie ses conditions d'application, puis prépare le graphique, la légende et le paragraphe Méthodes.",
+    "seeDemo": "Essayer le choix du test",
+    "symbolAlt": "Symbole ANOVALIS : un A en forme de lambda, trois barres et une orbite",
+    "chipP": "p = 0,003",
+    "chipPLabel": "Valeur de p",
+    "chipTest": "ANOVA",
+    "chipTestLabel": "Test proposé",
+    "problemTitle": "L'analyse ne devrait pas être l'étape que l'on redoute.",
+    "problemLead": "Après des semaines d'expériences, les statistiques se jouent souvent à la fin, dans l'urgence, avec un test choisi par habitude.",
+    "problems": [
+      {
+        "title": "Un test choisi par habitude",
+        "text": "Test t ou ANOVA, paramétrique ou non : le choix se fait souvent au jugé."
+      },
+      {
+        "title": "Des conditions jamais vérifiées",
+        "text": "Normalité, égalité des variances, appariement : rarement contrôlés avant le calcul."
+      },
+      {
+        "title": "Une rédaction qui traîne",
+        "text": "Figure, légende et paragraphe Méthodes se refont à la main pour chaque article."
+      }
+    ],
+    "flowTitle": "Des données au paragraphe Méthodes, en cinq étapes.",
+    "flowLead": "ANOVALIS suit la démarche d'un statisticien et l'explique à chaque étape.",
+    "flow": [
+      {
+        "title": "Données",
+        "text": "Un tableau importé, ou les échantillons d'un autre logiciel CYTOVEX"
+      },
+      {
+        "title": "Question",
+        "text": "Comparer des groupes, suivre une évolution, chercher un lien"
+      },
+      {
+        "title": "Conditions",
+        "text": "Normalité, variances et appariement vérifiés"
+      },
+      {
+        "title": "Test",
+        "text": "Le test adapté, avec la raison de ce choix"
+      },
+      {
+        "title": "Publication",
+        "text": "Graphique, légende et paragraphe Méthodes prêts à relire"
+      }
+    ],
+    "demoTitle": "Quatre questions, un test.",
+    "demoLead": "Une version simplifiée du raisonnement d'ANOVALIS. Décrivez vos données : le test adapté s'affiche, avec une ligne pour la section Méthodes.",
+    "demo": {
+      "caption": "Démonstration simplifiée du choix du test",
+      "q1": "Que mesurez-vous ?",
+      "q1a": [
+        "Une valeur numérique (concentration, taille…)",
+        "Une catégorie (positif ou négatif…)"
+      ],
+      "q2": "Combien de groupes comparez-vous ?",
+      "q2a": [
+        "2 groupes",
+        "3 groupes ou plus"
+      ],
+      "q3": "Les mêmes échantillons sont-ils mesurés plusieurs fois ?",
+      "q3a": [
+        "Non, groupes indépendants",
+        "Oui, mesures appariées"
+      ],
+      "q4": "Les données suivent-elles une loi normale ?",
+      "q4a": [
+        "Oui",
+        "Non, ou je ne sais pas"
+      ],
+      "q4hint": "ANOVALIS le vérifiera pour vous, par exemple avec le test de Shapiro-Wilk.",
+      "result": "Test proposé",
+      "posthoc": "Comparaisons deux à deux",
+      "methods": "Pour la section Méthodes",
+      "methodsTpl": "Analyse statistique : {test} (α = 0,05).",
+      "methodsPosthocTpl": "Analyse statistique : {test} (α = 0,05), suivie de comparaisons deux à deux ({posthoc}).",
+      "note": "Démonstration indicative : ANOVALIS tiendra aussi compte de la taille des échantillons et de l'égalité des variances.",
+      "tests": {
+        "welch": "test t de Welch",
+        "pairedT": "test t apparié",
+        "mannWhitney": "test de Mann-Whitney",
+        "wilcoxon": "test des rangs signés de Wilcoxon",
+        "anova": "ANOVA à un facteur",
+        "rmAnova": "ANOVA à mesures répétées",
+        "kruskal": "test de Kruskal-Wallis",
+        "friedman": "test de Friedman",
+        "chi2": "test du χ² d'indépendance",
+        "fisher": "test exact de Fisher si les effectifs sont faibles",
+        "mcnemar": "test de McNemar",
+        "cochran": "test Q de Cochran"
+      },
+      "posthocs": {
+        "anova": "test de Tukey",
+        "rmAnova": "tests t appariés, correction de Holm",
+        "kruskal": "test de Dunn",
+        "friedman": "tests de Wilcoxon, correction de Holm",
+        "chi2": "tests du χ² deux à deux, correction de Holm",
+        "cochran": "tests de McNemar, correction de Holm"
+      }
+    },
+    "featuresTitle": "Un statisticien patient, à côté de la paillasse.",
+    "features": [
+      {
+        "title": "Un choix de test expliqué",
+        "text": "Chaque proposition est justifiée, pour comprendre et pas seulement appliquer."
+      },
+      {
+        "title": "Des conditions vérifiées",
+        "text": "Normalité, variances et appariement contrôlés avant tout calcul."
+      },
+      {
+        "title": "Un graphique adapté",
+        "text": "Une figure cohérente avec le test choisi, prête pour un article."
+      },
+      {
+        "title": "Méthodes et légende rédigées",
+        "text": "Un paragraphe Méthodes et une légende de figure prêts à relire."
+      },
+      {
+        "title": "Relié à la suite",
+        "text": "ANOVALIS lit les codes d'échantillons de CELLAR et les lots de RÉACTALIS, sans jamais les modifier."
+      },
+      {
+        "title": "Des calculs de référence",
+        "text": "Le moteur s'appuie sur SciPy et statsmodels, les bibliothèques scientifiques de référence."
+      }
+    ],
+    "compareCaption": "Comparaison entre la démarche habituelle et ANOVALIS",
+    "compareNeed": "Ce dont le chercheur a besoin",
+    "compareOld": "Tableur et habitudes",
+    "compareRows": [
+      "Un test justifié par les données",
+      "Conditions d'application vérifiées",
+      "Paragraphe Méthodes rédigé",
+      "Figure et légende cohérentes",
+      "Lien avec les échantillons du laboratoire"
+    ],
+    "loaderTitle": "L'écran de démarrage d'ANOVALIS.",
+    "loaderLead": "Pendant le chargement du moteur statistique, le A se trace, les barres montent et les points s'alignent sur leur droite.",
+    "loaderHint": "Utilisez « Rejouer » pour revoir l'animation.",
+    "loaderFrame": "Écran de démarrage animé d'ANOVALIS",
+    "roadmapTitle": "Où en est ANOVALIS.",
+    "roadmapLead": "Le cahier des charges est rédigé. Un prototype validera ensuite le moteur de calcul, avant les essais en laboratoire.",
+    "roadmapCta": "Donner votre avis",
+    "roadmap": [
+      "Cahier des charges",
+      "Prototype",
+      "Phase de test en laboratoire",
+      "Commercialisation"
+    ]
+  },
   clips: {
     label: "Extraits de CELLAR",
     note: "Captures de l'application réelle, en accéléré.",
@@ -231,7 +536,7 @@ const fr = {
     journey: [
       { when: "Hier", title: "Cahiers et tableurs", text: "Les informations se dispersent, les étiquettes s'effacent, la traçabilité dépend de la mémoire de l'équipe." },
       { when: "Aujourd'hui", title: "CELLAR", text: "Un premier logiciel pour la cryoconservation : chaque ampoule a une entrée, un emplacement et une archive." },
-      { when: "Demain", title: "La gamme CYTOVEX", text: "Stocks, équipements, données : des logiciels qui partagent la même ergonomie et les mêmes droits." },
+      { when: "Demain", title: "La gamme CYTOVEX", text: "RÉACTALIS pour les stocks, ANOVALIS pour les statistiques, puis les équipements et les données : des logiciels qui partagent la même ergonomie et les mêmes droits." },
     ],
     valuesTitle: "Cinq engagements, dans chaque logiciel.",
     valuesLabel: "Nos engagements",

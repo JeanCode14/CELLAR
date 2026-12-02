@@ -5,12 +5,14 @@ const en: Messages = {
     "/": "CYTOVEX — Science, engineered digitally.",
     "/solutions": "Our solutions — CYTOVEX",
     "/cellar": "CELLAR — Cryopreservation and cell lines | CYTOVEX",
+    "/reactalis": "RÉACTALIS — Reagents and consumables | CYTOVEX",
+    "/anovalis": "ANOVALIS — Statistics for biology | CYTOVEX",
     "/vision": "Our vision — CYTOVEX",
     "/support": "Support — CYTOVEX",
     "/contact": "Contact — CYTOVEX",
     "/mentions-legales": "Legal notice — CYTOVEX",
     "/confidentialite": "Privacy policy — CYTOVEX",
-    description: "CYTOVEX, software publisher for the life sciences. First product: CELLAR.",
+    description: "CYTOVEX, software publisher for the life sciences. Products: CELLAR, RÉACTALIS and ANOVALIS.",
   },
   nav: {
     home: "Home",
@@ -33,6 +35,8 @@ const en: Messages = {
     test: "In testing",
     disponible: "Available",
     preparation: "In development",
+    prototype: "First prototype",
+    conception: "In design",
   },
   apps: {
     cellar: {
@@ -40,9 +44,13 @@ const en: Messages = {
       description:
         "The register for liquid nitrogen tanks and freezers: every cell, sample or reagent located to the exact position, with its full history.",
     },
-    stock: {
-      domain: "Stock and consumables",
-      description: "Track quantities, batches and expiry dates, and plan orders ahead.",
+    reactalis: {
+      domain: "Reagents and consumables",
+      description: "Your lab's reagents and consumables: batches, expiry dates, storage zones and alerts before you run out.",
+    },
+    anovalis: {
+      domain: "Statistics for biology",
+      description: "Choose the right test, check its assumptions, then prepare the figure, the legend and the Methods paragraph.",
     },
     equip: {
       domain: "Equipment and maintenance",
@@ -54,7 +62,7 @@ const en: Messages = {
     },
   },
   network: {
-    title: "CYTOVEX at the centre, linked to its software: CELLAR, then STOCK, EQUIP and DATA in development.",
+    title: "CYTOVEX at the centre, linked to its software: CELLAR, RÉACTALIS and ANOVALIS, then EQUIP and DATA in development.",
     discover: "Discover",
   },
   marquee: [
@@ -67,6 +75,7 @@ const en: Messages = {
     "Equipment",
     "Scientific data",
     "Traceability",
+    "Statistics",
   ],
   footer: {
     tagline: "Software publisher for the life sciences.",
@@ -96,7 +105,7 @@ const en: Messages = {
       "In many labs, samples, stock and equipment are still managed with notebooks and spreadsheets. Information gets lost, and traceability depends on the team's memory.",
     about2:
       "CYTOVEX designs tools that simplify these tasks, strengthen traceability and make life easier for researchers, technicians and lab managers.",
-    rangeTitle: "One product today, a full range in the making.",
+    rangeTitle: "A range built one product at a time.",
     rangeAll: "See all solutions",
     seeCellar: "See CELLAR",
     valuesTitle: "What guides our software.",
@@ -114,8 +123,8 @@ const en: Messages = {
     kicker: "Our solutions",
     title: "One piece of software for each lab need.",
     lead: "CYTOVEX is the parent brand. Each product has its own name and purpose, and they all share the same user experience.",
-    discoverCellar: "Discover CELLAR",
-    workingNames: "STOCK, EQUIP and DATA are working names and may change.",
+    discover: "Discover",
+    workingNames: "EQUIP and DATA are working names and may change.",
     commonTitle: "A common foundation for every product.",
     common: [
       { title: "Shared navigation", text: "If you can use CELLAR, you'll feel at home in the next products." },
@@ -186,6 +195,302 @@ const en: Messages = {
     roadmap: ["Design", "Development", "Lab testing phase", "Commercial launch"],
     roadmapState: { done: "Done", current: "In progress", next: "Upcoming" },
   },
+  reactalis: {
+    "kicker": "CYTOVEX software for lab stock",
+    "title1": "Every reagent ",
+    "titleAccent": "tracked",
+    "title2": " from delivery to the last drop.",
+    "lead": "RÉACTALIS manages your lab's reagents and consumables: products, batches, expiry dates, storage zones and movements, with an alert before you run out.",
+    "seeDemo": "See the demo",
+    "symbolAlt": "RÉACTALIS symbol: an Erlenmeyer flask circled by an orbit",
+    "chipExpiry": "Expiring soon",
+    "chipZone": "Lab zone",
+    "problemTitle": "Nobody should find the shelf empty by surprise.",
+    "problemLead": "Orders placed too late, expired batches at the back of a fridge: stock is often tracked in a spreadsheet nobody keeps up to date.",
+    "problems": [
+      {
+        "title": "Unexpected shortages",
+        "text": "The last bottle of medium goes on Friday evening, and Monday's experiment is off."
+      },
+      {
+        "title": "Forgotten batches",
+        "text": "An expired reagent sits at the back of the fridge while a new batch has already been opened."
+      },
+      {
+        "title": "Stock nobody can find",
+        "text": "No one knows which zone or which shelf the box is on."
+      }
+    ],
+    "flowTitle": "From delivery to use, in five steps.",
+    "flowLead": "RÉACTALIS follows the real path of a product through the lab.",
+    "flow": [
+      {
+        "title": "Product",
+        "text": "Internal reference, supplier, unit and alert threshold"
+      },
+      {
+        "title": "Batch",
+        "text": "Batch number, quantity received and expiry date"
+      },
+      {
+        "title": "Zone",
+        "text": "Zones L0, L1, L2… and exact location"
+      },
+      {
+        "title": "Movement",
+        "text": "Receipt, use, stock count or transfer, under your name"
+      },
+      {
+        "title": "Alert",
+        "text": "Low stock and upcoming expiry dates on the dashboard"
+      }
+    ],
+    "demoTitle": "First to expire, first out.",
+    "demoLead": "Here is part of the dashboard, with sample data. Record a withdrawal: RÉACTALIS always takes the batch that expires first, and warns you when stock drops below its threshold.",
+    "demo": {
+      "caption": "RÉACTALIS demo with sample data",
+      "kpis": [
+        "products",
+        "batches in stock",
+        "to order",
+        "expiring within 30 days"
+      ],
+      "product": "Product",
+      "lot": "Batch used first",
+      "expiry": "Expiry",
+      "stock": "Stock",
+      "zone": "Zone",
+      "out": "Use",
+      "reset": "Reset",
+      "inStock": "In stock",
+      "toOrder": "To order",
+      "outOfStock": "Out of stock",
+      "inDays": "in {n} d",
+      "noExpiry": "No expiry",
+      "threshold": "threshold {n}",
+      "hint": "Click “Use” to withdraw one unit.",
+      "logged": "Withdrawal recorded: 1 {unit} of {product}, batch {lot}.",
+      "units": [
+        "bottle",
+        "bottle",
+        "bottle",
+        "box"
+      ],
+      "products": [
+        "Trypsin-EDTA 0.25%",
+        "DMEM medium 4.5 g/L",
+        "Fetal bovine serum",
+        "200 µL filter tips"
+      ]
+    },
+    "featuresTitle": "Built for the bench, not for accounting.",
+    "features": [
+      {
+        "title": "First expired, first out",
+        "text": "Each time you take something, the batch that expires first is offered first."
+      },
+      {
+        "title": "Low-stock alerts",
+        "text": "One threshold per product: RÉACTALIS flags what needs ordering."
+      },
+      {
+        "title": "Expiry dates watched",
+        "text": "Batches close to their date show up before it is too late."
+      },
+      {
+        "title": "Zones shared across the suite",
+        "text": "Zone codes L0, L1, L2… are shared by all CYTOVEX software."
+      },
+      {
+        "title": "Complete history",
+        "text": "Every receipt, withdrawal and stock correction is dated and signed."
+      },
+      {
+        "title": "Nothing to install",
+        "text": "A single file, data in a shared lab folder and one backup a day."
+      }
+    ],
+    "compareCaption": "Comparison between a spreadsheet and RÉACTALIS",
+    "compareNeed": "What the lab needs",
+    "compareOld": "Spreadsheet",
+    "compareRows": [
+      "Alert before running out",
+      "Batch and expiry tracking",
+      "Which batch to use first",
+      "Dated history of movements",
+      "Stock shared by the team"
+    ],
+    "loaderTitle": "The RÉACTALIS start screen.",
+    "loaderLead": "While the app reads the catalogue and computes alerts, the flask fills up and its orbit closes.",
+    "loaderHint": "Use “Replay” to watch the animation again.",
+    "loaderFrame": "Animated RÉACTALIS start screen",
+    "roadmapTitle": "Where RÉACTALIS stands.",
+    "roadmapLead": "A first prototype already works: products, batches, zones, movements and alerts. It will be tested in the lab before going on sale.",
+    "roadmapCta": "Join the trials",
+    "roadmap": [
+      "Design",
+      "First prototype",
+      "Lab testing phase",
+      "Commercial launch"
+    ]
+  },
+  anovalis: {
+    "kicker": "CYTOVEX software for statistics",
+    "title1": "The right statistical test, ",
+    "titleAccent": "explained",
+    "title2": " and ready to publish.",
+    "lead": "ANOVALIS is a statistics assistant for biologists: it helps you choose the right test for your data, checks its assumptions, then prepares the graph, the legend and the Methods paragraph.",
+    "seeDemo": "Try the test chooser",
+    "symbolAlt": "ANOVALIS symbol: an A shaped like a lambda, three bars and an orbit",
+    "chipP": "p = 0.003",
+    "chipPLabel": "p-value",
+    "chipTest": "ANOVA",
+    "chipTestLabel": "Suggested test",
+    "problemTitle": "Analysis shouldn't be the step everyone dreads.",
+    "problemLead": "After weeks of experiments, statistics often happen at the very end, in a rush, with a test chosen out of habit.",
+    "problems": [
+      {
+        "title": "A test chosen out of habit",
+        "text": "t-test or ANOVA, parametric or not: the choice is often a guess."
+      },
+      {
+        "title": "Assumptions never checked",
+        "text": "Normality, equal variances, pairing: rarely checked before the calculation."
+      },
+      {
+        "title": "Writing that drags on",
+        "text": "Figure, legend and Methods paragraph are redone by hand for every paper."
+      }
+    ],
+    "flowTitle": "From data to Methods paragraph, in five steps.",
+    "flowLead": "ANOVALIS follows a statistician's reasoning and explains every step.",
+    "flow": [
+      {
+        "title": "Data",
+        "text": "An imported table, or samples from another CYTOVEX product"
+      },
+      {
+        "title": "Question",
+        "text": "Compare groups, follow a change, look for a link"
+      },
+      {
+        "title": "Assumptions",
+        "text": "Normality, variances and pairing checked"
+      },
+      {
+        "title": "Test",
+        "text": "The right test, with the reason for the choice"
+      },
+      {
+        "title": "Publication",
+        "text": "Graph, legend and Methods paragraph ready to review"
+      }
+    ],
+    "demoTitle": "Four questions, one test.",
+    "demoLead": "A simplified version of the ANOVALIS reasoning. Describe your data: the suitable test appears, with a line for your Methods section.",
+    "demo": {
+      "caption": "Simplified demo of the test chooser",
+      "q1": "What are you measuring?",
+      "q1a": [
+        "A numerical value (concentration, size…)",
+        "A category (positive or negative…)"
+      ],
+      "q2": "How many groups are you comparing?",
+      "q2a": [
+        "2 groups",
+        "3 groups or more"
+      ],
+      "q3": "Are the same samples measured more than once?",
+      "q3a": [
+        "No, independent groups",
+        "Yes, paired measurements"
+      ],
+      "q4": "Are the data normally distributed?",
+      "q4a": [
+        "Yes",
+        "No, or not sure"
+      ],
+      "q4hint": "ANOVALIS will check it for you, for example with the Shapiro-Wilk test.",
+      "result": "Suggested test",
+      "posthoc": "Pairwise comparisons",
+      "methods": "For the Methods section",
+      "methodsTpl": "Statistical analysis: {test} (α = 0.05).",
+      "methodsPosthocTpl": "Statistical analysis: {test} (α = 0.05), followed by pairwise comparisons ({posthoc}).",
+      "note": "Indicative demo: ANOVALIS will also take sample size and equality of variances into account.",
+      "tests": {
+        "welch": "Welch's t-test",
+        "pairedT": "paired t-test",
+        "mannWhitney": "Mann-Whitney test",
+        "wilcoxon": "Wilcoxon signed-rank test",
+        "anova": "one-way ANOVA",
+        "rmAnova": "repeated-measures ANOVA",
+        "kruskal": "Kruskal-Wallis test",
+        "friedman": "Friedman test",
+        "chi2": "χ² test of independence",
+        "fisher": "Fisher's exact test if counts are small",
+        "mcnemar": "McNemar test",
+        "cochran": "Cochran's Q test"
+      },
+      "posthocs": {
+        "anova": "Tukey's test",
+        "rmAnova": "paired t-tests, Holm correction",
+        "kruskal": "Dunn's test",
+        "friedman": "Wilcoxon tests, Holm correction",
+        "chi2": "pairwise χ² tests, Holm correction",
+        "cochran": "McNemar tests, Holm correction"
+      }
+    },
+    "featuresTitle": "A patient statistician, right next to the bench.",
+    "features": [
+      {
+        "title": "A test choice you understand",
+        "text": "Every suggestion is explained, so you understand rather than just apply."
+      },
+      {
+        "title": "Assumptions checked",
+        "text": "Normality, variances and pairing checked before any calculation."
+      },
+      {
+        "title": "The right graph",
+        "text": "A figure consistent with the chosen test, ready for a paper."
+      },
+      {
+        "title": "Methods and legend written",
+        "text": "A Methods paragraph and a figure legend ready to review."
+      },
+      {
+        "title": "Connected to the suite",
+        "text": "ANOVALIS reads sample codes from CELLAR and batches from RÉACTALIS, without ever changing them."
+      },
+      {
+        "title": "Trusted calculations",
+        "text": "The engine relies on SciPy and statsmodels, the reference scientific libraries."
+      }
+    ],
+    "compareCaption": "Comparison between the usual approach and ANOVALIS",
+    "compareNeed": "What researchers need",
+    "compareOld": "Spreadsheet and habits",
+    "compareRows": [
+      "A test justified by the data",
+      "Assumptions checked",
+      "Methods paragraph written",
+      "Consistent figure and legend",
+      "Link to the lab's samples"
+    ],
+    "loaderTitle": "The ANOVALIS start screen.",
+    "loaderLead": "While the statistics engine loads, the A is drawn, the bars rise and the points line up along their fit.",
+    "loaderHint": "Use “Replay” to watch the animation again.",
+    "loaderFrame": "Animated ANOVALIS start screen",
+    "roadmapTitle": "Where ANOVALIS stands.",
+    "roadmapLead": "The specifications are written. A prototype will then validate the calculation engine, before lab trials.",
+    "roadmapCta": "Share your feedback",
+    "roadmap": [
+      "Specifications",
+      "Prototype",
+      "Lab testing phase",
+      "Commercial launch"
+    ]
+  },
   clips: {
     label: "CELLAR clips",
     note: "Recordings of the real app, sped up.",
@@ -229,7 +534,7 @@ const en: Messages = {
     journey: [
       { when: "Yesterday", title: "Notebooks and spreadsheets", text: "Information gets scattered, labels fade, traceability depends on the team's memory." },
       { when: "Today", title: "CELLAR", text: "A first product for cryopreservation: every vial has an entry, a location and an archive." },
-      { when: "Tomorrow", title: "The CYTOVEX range", text: "Stock, equipment, data: software that shares the same user experience and permissions." },
+      { when: "Tomorrow", title: "The CYTOVEX range", text: "RÉACTALIS for stock, ANOVALIS for statistics, then equipment and data: software that shares the same user experience and permissions." },
     ],
     valuesTitle: "Five commitments, in every product.",
     valuesLabel: "Our commitments",

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ANOVALIS — écran de démarrage</title>
+<style>
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url(fonts/space-grotesk-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+:root { color-scheme: dark; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: radial-gradient(120% 90% at 50% 35%, #2A2763 0%, #142847 52%, #0A1726 100%) #10243A;
+  color: #EAF1F7; font-family: Inter, system-ui, sans-serif; overflow: hidden;
+}
+.stage { height: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.4vh; padding: 20px 16px 56px; }
+svg.emblem { width: min(46vw, 260px, 38vh); height: auto; overflow: visible; }
+.fb { transform-box: fill-box; }
+
+/* état final par défaut ; .play rejoue la séquence */
+.play .grid line { animation: fadeG .8s ease both; }
+.grid line { opacity: .14; }
+.play .a-back  { animation: fadeB .7s ease .2s both; }
+.a-back { opacity: .55; }
+.play .a-trace { stroke-dasharray: 1; animation: draw 1.1s cubic-bezier(.6,0,.3,1) .35s both, fadeOut .5s ease 1.6s both; }
+.a-trace { opacity: 0; }
+.play .a-arch  { animation: fade .6s ease 1.25s both; }
+.bar { transform-origin: 50% 100%; }
+.play .bar     { animation: grow .7s cubic-bezier(.25,1.4,.45,1) both; }
+.play .bar.b1  { animation-delay: 1.55s; } .play .bar.b2 { animation-delay: 1.72s; } .play .bar.b3 { animation-delay: 1.89s; }
+.play .a-sweep { stroke-dasharray: 1; animation: draw .8s cubic-bezier(.5,0,.2,1) 2.15s both; }
+.dot { opacity: 0; }
+.play .dot { animation: pop .45s cubic-bezier(.3,1.6,.5,1) both; }
+.play .dot.d1 { animation-delay: 2.5s; } .play .dot.d2 { animation-delay: 2.6s; } .play .dot.d3 { animation-delay: 2.7s; }
+.play .fit { stroke-dasharray: 1; animation: draw .6s ease 2.85s both; }
+.fit { opacity: .9; }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeB { from { opacity: 0; } to { opacity: .55; } }
+@keyframes fadeG { from { opacity: 0; } to { opacity: .14; } }
+@keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+@keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes pop { 0% { opacity: 0; transform: scale(0); } 100% { opacity: 1; transform: scale(1); } }
+.dot { transform-box: fill-box; transform-origin: 50% 50%; }
+
+.word { display: flex; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(30px, 9vw, 58px); letter-spacing: .06em; line-height: 1; margin: 0; }
+.word span { display: inline-block; }
+.play .word span { animation: letter .5s cubic-bezier(.2,.8,.3,1) both; }
+@keyframes letter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.tag { display: flex; align-items: center; gap: 12px; color: #C3B8F2; font-size: clamp(11px, 2.6vw, 15px); letter-spacing: .04em; margin: 0; text-align: center; }
+.tag i { display: block; width: 26px; height: 3px; border-radius: 2px; background: #A592E8; flex: none; }
+.play .tag { animation: fade .6s ease 2.6s both; }
+.prog { width: min(70vw, 280px); display: grid; gap: 8px; margin-top: 1vh; }
+.play .prog { animation: fade .4s ease .3s both; }
+.bar-t { height: 4px; border-radius: 4px; background: rgba(234,241,247,.14); overflow: hidden; }
+.bar-t i { display: block; height: 100%; width: 100%; transform-origin: 0 50%; transform: scaleX(var(--p, 1)); border-radius: 4px; background: linear-gradient(90deg, #6C4FC1, #287BC1, #25B7A5); }
+.st { display: flex; justify-content: space-between; font-size: 12px; color: #A9B6D6; font-variant-numeric: tabular-nums; }
+.foot { position: fixed; left: 0; right: 0; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); text-align: center; font-size: 12px; color: #A9B6D6; }
+.foot b { color: #EAF1F7; font-weight: 400; letter-spacing: .04em; }
+.replay {
+  position: fixed; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  font: 600 11px/1 Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase;
+  color: #C3B8F2; background: transparent; border: 1px solid rgba(165,146,232,.35); border-radius: 999px;
+  padding: 9px 14px; cursor: pointer; transition: background .2s, border-color .2s;
+}
+.replay:hover { background: rgba(165,146,232,.1); border-color: rgba(165,146,232,.7); }
+.replay:focus-visible { outline: 2px solid #EAF1F7; outline-offset: 3px; }
+@media (max-width: 420px) { .foot { text-align: left; padding-left: 16px; } }
+@media (prefers-reduced-motion: reduce) { .play * { animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <svg class="emblem" viewBox="-8 -4 216 212" aria-hidden="true">
+    <defs>
+      <linearGradient id="ga" x1="40" y1="20" x2="170" y2="180" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8A6BE0"/><stop offset=".45" stop-color="#6C4FC1"/><stop offset="1" stop-color="#287BC1"/></linearGradient>
+      <linearGradient id="gb" x1="0" y1="180" x2="0" y2="96" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1C9C8C"/><stop offset=".6" stop-color="#25B7A5"/><stop offset="1" stop-color="#6FE0D1"/></linearGradient>
+      <linearGradient id="go" x1="-98" y1="0" x2="98" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6C4FC1"/><stop offset=".55" stop-color="#287BC1"/><stop offset="1" stop-color="#25B7A5"/></linearGradient>
+      <mask id="mk" maskUnits="userSpaceOnUse" x="-40" y="-40" width="280" height="280">
+        <rect x="-40" y="-40" width="280" height="280" fill="#fff"/>
+        <path d="M68 180 V149 Q68 146 71 146 H81 Q84 146 84 149 V180 Z M91 180 V125 Q91 122 94 122 H104 Q107 122 107 125 V180 Z M114 180 V101 Q114 98 117 98 H127 Q130 98 130 101 V180 Z" fill="#000" stroke="#000" stroke-width="10" stroke-linejoin="round"/>
+        <path d="M-98 0 A98 40 0 0 0 98 0 A98 27 0 0 1 -98 0 Z" transform="translate(100 134) rotate(-24)" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+      </mask>
+      <mask id="mm" maskUnits="userSpaceOnUse" x="-40" y="-40" width="280" height="280">
+        <rect x="-40" y="-40" width="280" height="280" fill="#fff"/>
+        <path d="M-98 0 A98 27 0 0 0 98 0 L160 0 L160 220 L-160 220 L-160 0 Z" transform="translate(100 134) rotate(-24)" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+      </mask>
+      <mask id="ms" maskUnits="userSpaceOnUse" x="-40" y="-40" width="280" height="280">
+        <path class="a-sweep" pathLength="1" d="M-98 0 A98 34 0 0 0 98 0" transform="translate(100 134) rotate(-24)" fill="none" stroke="#fff" stroke-width="32"/>
+      </mask>
+    </defs>
+    <g class="grid" stroke="#C3B8F2" stroke-width="1">
+      <line x1="10" y1="60" x2="190" y2="60" style="animation-delay:.05s"/>
+      <line x1="10" y1="100" x2="190" y2="100" style="animation-delay:.12s"/>
+      <line x1="10" y1="140" x2="190" y2="140" style="animation-delay:.19s"/>
+    </g>
+    <path class="a-back" d="M-98 0 A98 34 0 0 1 98 0 A98 28 0 0 0 -98 0 Z" transform="translate(100 134) rotate(-24)" fill="url(#go)"/>
+    <path class="a-trace" pathLength="1" d="M22 180 L83 42 Q100 6 117 42 L180 180 L142 180 L100 84 L58 180 Z" fill="none" stroke="#A592E8" stroke-width="3" stroke-linejoin="round"/>
+    <path class="a-arch" d="M22 180 L83 42 Q100 6 117 42 L180 180 L142 180 L100 84 L58 180 Z" fill="url(#ga)" fill-rule="evenodd" mask="url(#mk)"/>
+    <g mask="url(#mm)">
+      <path class="bar b1 fb" d="M68 180 V149 Q68 146 71 146 H81 Q84 146 84 149 V180 Z" fill="url(#gb)"/>
+      <path class="bar b2 fb" d="M91 180 V125 Q91 122 94 122 H104 Q107 122 107 125 V180 Z" fill="url(#gb)"/>
+      <path class="bar b3 fb" d="M114 180 V101 Q114 98 117 98 H127 Q130 98 130 101 V180 Z" fill="url(#gb)"/>
+    </g>
+    <path d="M-98 0 A98 40 0 0 0 98 0 A98 27 0 0 1 -98 0 Z" transform="translate(100 134) rotate(-24)" fill="url(#go)" mask="url(#ms)"/>
+    <path class="fit" pathLength="1" d="M60 150 L146 82" fill="none" stroke="#EAF1F7" stroke-width="2" stroke-dasharray="1" stroke-linecap="round" opacity=".9"/>
+    <circle class="dot d1" cx="76" cy="136" r="4" fill="#EAF1F7"/>
+    <circle class="dot d2" cx="99" cy="112" r="4" fill="#EAF1F7"/>
+    <circle class="dot d3" cx="122" cy="88" r="4" fill="#EAF1F7"/>
+  </svg>
+  <h1 class="word" id="word" aria-label="ANOVALIS"></h1>
+  <p class="tag"><i></i><span id="tag"></span><i></i></p>
+  <div class="prog" id="prog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+    <div class="bar-t"><i id="fill"></i></div>
+    <div class="st"><span id="stTxt"></span><span id="stPct">100 %</span></div>
+  </div>
+</div>
+<p class="foot">By <b>CYTOVEX</b></p>
+<button class="replay" id="replay" type="button"></button>
+
+<script>
+(function () {
+  "use strict";
+  var I18N = {
+    fr: { tag: "Analysez · Comprenez · Explorez", replay: "Rejouer", steps: ["Démarrage", "Chargement du moteur statistique", "Préparation des tests", "Prêt"] },
+    en: { tag: "Analyse · Understand · Explore", replay: "Replay", steps: ["Starting", "Loading the statistics engine", "Preparing the tests", "Ready"] },
+    de: { tag: "Analysieren · Verstehen · Erkunden", replay: "Erneut abspielen", steps: ["Start", "Statistik-Engine wird geladen", "Tests werden vorbereitet", "Bereit"] },
+    es: { tag: "Analiza · Comprende · Explora", replay: "Repetir", steps: ["Inicio", "Carga del motor estadístico", "Preparación de las pruebas", "Listo"] },
+    it: { tag: "Analizza · Comprendi · Esplora", replay: "Riproduci", steps: ["Avvio", "Caricamento del motore statistico", "Preparazione dei test", "Pronto"] }
+  };
+  var lang = (new URLSearchParams(location.search).get("lang") || "fr").slice(0, 2);
+  var T = I18N[lang] || I18N.fr;
+  document.documentElement.lang = I18N[lang] ? lang : "fr";
+  document.getElementById("tag").textContent = T.tag;
+  document.getElementById("replay").textContent = T.replay;
+
+  var word = document.getElementById("word");
+  "ANOVALIS".split("").forEach(function (c, i) {
+    var s = document.createElement("span"); s.textContent = c; s.setAttribute("aria-hidden", "true");
+    s.style.animationDelay = (2.05 + i * 0.06) + "s"; word.appendChild(s);
+  });
+
+  var stage = document.getElementById("stage"), fill = document.getElementById("fill"),
+      pct = document.getElementById("stPct"), txt = document.getElementById("stTxt"), prog = document.getElementById("prog");
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, timer = null;
+  var thresholds = [0, 15, 70, 100];
+
+  function set(v) {
+    fill.style.setProperty("--p", v / 100);
+    pct.textContent = v + " %";
+    prog.setAttribute("aria-valuenow", v);
+    var label = T.steps[0];
+    for (var i = 0; i < thresholds.length; i++) if (v >= thresholds[i]) label = T.steps[i];
+    txt.textContent = label;
+  }
+
+  function play() {
+    clearInterval(timer);
+    stage.classList.remove("play"); void stage.offsetWidth; stage.classList.add("play");
+    if (reduce) { set(100); return; }
+    var t0 = performance.now();
+    set(0);
+    timer = setInterval(function () {
+      var k = Math.min((performance.now() - t0) / 3400, 1);
+      set(k < 1 ? Math.floor(96 * k * k * (3 - 2 * k)) : 100);
+      if (k >= 1) clearInterval(timer);
+    }, 50);
+  }
+
+  document.getElementById("replay").addEventListener("click", play);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(play); else play();
+})();
+</script>
+</body>
+</html>
