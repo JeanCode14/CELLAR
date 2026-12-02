@@ -10,10 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AnovalisRouteImport } from './routes/anovalis'
 import { Route as CellarRouteImport } from './routes/cellar'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
+import { Route as ReactalisRouteImport } from './routes/reactalis'
 import { Route as SolutionsRouteImport } from './routes/solutions'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as VisionRouteImport } from './routes/vision'
@@ -21,6 +23,11 @@ import { Route as VisionRouteImport } from './routes/vision'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AnovalisRoute = AnovalisRouteImport.update({
+  id: '/anovalis',
+  path: '/anovalis',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CellarRoute = CellarRouteImport.update({
@@ -43,6 +50,11 @@ const MentionsLegalesRoute = MentionsLegalesRouteImport.update({
   path: '/mentions-legales',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReactalisRoute = ReactalisRouteImport.update({
+  id: '/reactalis',
+  path: '/reactalis',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolutionsRoute = SolutionsRouteImport.update({
   id: '/solutions',
   path: '/solutions',
@@ -61,20 +73,24 @@ const VisionRoute = VisionRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/anovalis': typeof AnovalisRoute
   '/cellar': typeof CellarRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/reactalis': typeof ReactalisRoute
   '/solutions': typeof SolutionsRoute
   '/support': typeof SupportRoute
   '/vision': typeof VisionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/anovalis': typeof AnovalisRoute
   '/cellar': typeof CellarRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/reactalis': typeof ReactalisRoute
   '/solutions': typeof SolutionsRoute
   '/support': typeof SupportRoute
   '/vision': typeof VisionRoute
@@ -82,10 +98,12 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/anovalis': typeof AnovalisRoute
   '/cellar': typeof CellarRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/reactalis': typeof ReactalisRoute
   '/solutions': typeof SolutionsRoute
   '/support': typeof SupportRoute
   '/vision': typeof VisionRoute
@@ -94,30 +112,36 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/anovalis'
     | '/cellar'
     | '/confidentialite'
     | '/contact'
     | '/mentions-legales'
+    | '/reactalis'
     | '/solutions'
     | '/support'
     | '/vision'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/anovalis'
     | '/cellar'
     | '/confidentialite'
     | '/contact'
     | '/mentions-legales'
+    | '/reactalis'
     | '/solutions'
     | '/support'
     | '/vision'
   id:
     | '__root__'
     | '/'
+    | '/anovalis'
     | '/cellar'
     | '/confidentialite'
     | '/contact'
     | '/mentions-legales'
+    | '/reactalis'
     | '/solutions'
     | '/support'
     | '/vision'
@@ -125,10 +149,12 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AnovalisRoute: typeof AnovalisRoute
   CellarRoute: typeof CellarRoute
   ConfidentialiteRoute: typeof ConfidentialiteRoute
   ContactRoute: typeof ContactRoute
   MentionsLegalesRoute: typeof MentionsLegalesRoute
+  ReactalisRoute: typeof ReactalisRoute
   SolutionsRoute: typeof SolutionsRoute
   SupportRoute: typeof SupportRoute
   VisionRoute: typeof VisionRoute
@@ -141,6 +167,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/anovalis': {
+      id: '/anovalis'
+      path: '/anovalis'
+      fullPath: '/anovalis'
+      preLoaderRoute: typeof AnovalisRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cellar': {
@@ -171,6 +204,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MentionsLegalesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/reactalis': {
+      id: '/reactalis'
+      path: '/reactalis'
+      fullPath: '/reactalis'
+      preLoaderRoute: typeof ReactalisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solutions': {
       id: '/solutions'
       path: '/solutions'
@@ -197,10 +237,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AnovalisRoute: AnovalisRoute,
   CellarRoute: CellarRoute,
   ConfidentialiteRoute: ConfidentialiteRoute,
   ContactRoute: ContactRoute,
   MentionsLegalesRoute: MentionsLegalesRoute,
+  ReactalisRoute: ReactalisRoute,
   SolutionsRoute: SolutionsRoute,
   SupportRoute: SupportRoute,
   VisionRoute: VisionRoute,

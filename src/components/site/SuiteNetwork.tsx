@@ -5,14 +5,16 @@ import { useT } from "@/i18n";
 
 /*
  * L'architecture CYTOVEX dessinée comme une molécule : la marque mère au centre,
- * chaque logiciel est un atome relié. CELLAR est actif, les autres sont en pointillés.
+ * chaque logiciel est un atome relié. Les logiciels qui ont leur page sont pleins et cliquables,
+ * les autres sont en pointillés.
  */
 const CENTER = { x: 300, y: 250 };
-const POS: Record<string, { x: number; y: number; label: "below" | "above" }> = {
-  cellar: { x: 492, y: 104, label: "below" },
-  stock: { x: 516, y: 372, label: "below" },
-  equip: { x: 112, y: 400, label: "below" },
-  data: { x: 96, y: 118, label: "below" },
+const POS: Record<string, { x: number; y: number }> = {
+  cellar: { x: 474, y: 92 },
+  reactalis: { x: 522, y: 334 },
+  anovalis: { x: 96, y: 300 },
+  equip: { x: 312, y: 452 },
+  data: { x: 126, y: 82 },
 };
 
 export function SuiteNetwork() {
@@ -20,16 +22,20 @@ export function SuiteNetwork() {
   const t = useT();
 
   return (
-    <svg viewBox="0 0 600 500" className="h-auto w-full max-w-[560px]" role="img" aria-labelledby="net-title">
+    <svg viewBox="0 0 600 540" className="h-auto w-full max-w-[560px]" role="img" aria-labelledby="net-title">
       <title id="net-title">{t.network.title}</title>
       <defs>
         <radialGradient id="net-glow">
           <stop offset="0" stopColor="#25b7a5" stopOpacity=".35" />
           <stop offset="1" stopColor="#25b7a5" stopOpacity="0" />
         </radialGradient>
-        <clipPath id="net-cellar-clip">
-          <circle cx={POS.cellar!.x} cy={POS.cellar!.y} r="40" />
-        </clipPath>
+        {suiteApps
+          .filter((app) => app.page && POS[app.id])
+          .map((app) => (
+            <clipPath key={app.id} id={`net-clip-${app.id}`}>
+              <circle cx={POS[app.id]!.x} cy={POS[app.id]!.y} r={app.id === "cellar" ? 40 : 46} />
+            </clipPath>
+          ))}
       </defs>
 
       <circle cx={CENTER.x} cy={CENTER.y} r="150" fill="url(#net-glow)" />
@@ -42,7 +48,7 @@ export function SuiteNetwork() {
       {suiteApps.map((app, i) => {
         const p = POS[app.id];
         if (!p) return null;
-        const active = app.status !== "preparation";
+        const active = !!app.page;
         return (
           <line
             key={`l-${app.id}`}
@@ -64,7 +70,8 @@ export function SuiteNetwork() {
       {suiteApps.map((app, i) => {
         const p = POS[app.id];
         if (!p) return null;
-        const active = app.status !== "preparation";
+        const active = !!app.page;
+        const page = app.page;
         const delay = `${900 + i * 180}ms`;
         return (
           <g
@@ -75,8 +82,8 @@ export function SuiteNetwork() {
               role: "link",
               tabIndex: 0,
               "aria-label": `${t.network.discover} ${app.name}`,
-              onClick: () => navigate({ to: "/cellar" }),
-              onKeyDown: (e: React.KeyboardEvent) => e.key === "Enter" && navigate({ to: "/cellar" }),
+              onClick: () => page && navigate({ to: page }),
+              onKeyDown: (e: React.KeyboardEvent) => e.key === "Enter" && page && navigate({ to: page }),
             })}
           >
             {active ? (
@@ -85,11 +92,11 @@ export function SuiteNetwork() {
                 {app.icon && (
                   <image
                     href={app.icon}
-                    x={p.x - 40}
-                    y={p.y - 40}
-                    width="80"
-                    height="80"
-                    clipPath="url(#net-cellar-clip)"
+                    x={p.x - (app.id === "cellar" ? 40 : 46)}
+                    y={p.y - (app.id === "cellar" ? 40 : 46)}
+                    width={app.id === "cellar" ? 80 : 92}
+                    height={app.id === "cellar" ? 80 : 92}
+                    clipPath={`url(#net-clip-${app.id})`}
                   />
                 )}
               </>

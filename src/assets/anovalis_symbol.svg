@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 212" width="212" height="212" role="img" aria-label="Symbole ANOVALIS">
+<g transform="translate(6 0)"><defs>
+  <linearGradient id="sa" x1="40" y1="20" x2="170" y2="180" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#8A6BE0"/><stop offset=".45" stop-color="#6C4FC1"/><stop offset="1" stop-color="#287BC1"/>
+  </linearGradient>
+  <linearGradient id="sb" x1="0" y1="180" x2="0" y2="96" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1C9C8C"/><stop offset=".6" stop-color="#25B7A5"/><stop offset="1" stop-color="#6FE0D1"/>
+  </linearGradient>
+  <linearGradient id="so" x1="-98" y1="0" x2="98" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#6C4FC1"/><stop offset=".55" stop-color="#287BC1"/><stop offset="1" stop-color="#25B7A5"/>
+  </linearGradient>
+  <mask id="sk" maskUnits="userSpaceOnUse" x="-40" y="-40" width="280" height="280">
+    <rect x="-40" y="-40" width="280" height="280" fill="#fff"/>
+    <path d="M68 180 V149 Q68 146 71 146 H81 Q84 146 84 149 V180 Z M91 180 V125 Q91 122 94 122 H104 Q107 122 107 125 V180 Z M114 180 V101 Q114 98 117 98 H127 Q130 98 130 101 V180 Z" fill="#000" stroke="#000" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M-98 0 A98 40 0 0 0 98 0 A98 27 0 0 1 -98 0 Z" transform="translate(100 134) rotate(-24)" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+  </mask>
+  <mask id="sm" maskUnits="userSpaceOnUse" x="-40" y="-40" width="280" height="280">
+    <rect x="-40" y="-40" width="280" height="280" fill="#fff"/>
+    <path d="M-98 0 A98 27 0 0 0 98 0 L160 0 L160 220 L-160 220 L-160 0 Z" transform="translate(100 134) rotate(-24)" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+  </mask>
+</defs>
+<path d="M-98 0 A98 34 0 0 1 98 0 A98 28 0 0 0 -98 0 Z" transform="translate(100 134) rotate(-24)" fill="url(#so)" opacity=".55"/>
+<path d="M22 180 L83 42 Q100 6 117 42 L180 180 L142 180 L100 84 L58 180 Z" fill="url(#sa)" fill-rule="evenodd" mask="url(#sk)"/>
+<path d="M68 180 V149 Q68 146 71 146 H81 Q84 146 84 149 V180 Z M91 180 V125 Q91 122 94 122 H104 Q107 122 107 125 V180 Z M114 180 V101 Q114 98 117 98 H127 Q130 98 130 101 V180 Z" fill="url(#sb)" mask="url(#sm)"/>
+<path d="M-98 0 A98 40 0 0 0 98 0 A98 27 0 0 1 -98 0 Z" transform="translate(100 134) rotate(-24)" fill="url(#so)"/></g>
+</svg>

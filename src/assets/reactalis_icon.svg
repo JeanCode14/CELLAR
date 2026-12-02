@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Icône RÉACTALIS">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16324F"/><stop offset="1" stop-color="#10243A"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<g transform="translate(56 50) scale(2)"><defs>
+  <linearGradient id="ao" x1="-100" y1="0" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#287BC1"/><stop offset=".55" stop-color="#25B7A5"/><stop offset="1" stop-color="#7FE0D3"/>
+  </linearGradient>
+  <radialGradient id="al" cx="88" cy="128" r="70" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#8BE6DA"/><stop offset=".5" stop-color="#25B7A5"/><stop offset="1" stop-color="#14786D"/>
+  </radialGradient>
+  <clipPath id="ac"><path d="M86 30 V74 L50 148 Q42 170 66 174 H134 Q158 170 150 148 L114 74 V30 Z"/></clipPath>
+  <mask id="ak" maskUnits="userSpaceOnUse" x="-30" y="-30" width="260" height="260"><rect x="-30" y="-30" width="260" height="260" fill="#fff"/><path d="M-100 0 A100 47 0 0 0 100 0 A100 28 0 0 1 -100 0 Z" transform="translate(100 128) rotate(-22)" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/></mask>
+</defs>
+<g>
+  <path d="M-100 0 A100 36 0 0 1 100 0 A100 29 0 0 0 -100 0 Z" transform="translate(100 128) rotate(-22)" fill="url(#ao)" opacity=".85"/>
+  <g mask="url(#ak)">
+  <path d="M86 30 V74 L50 148 Q42 170 66 174 H134 Q158 170 150 148 L114 74 V30 Z" fill="rgba(255,255,255,.10)"/>
+  <g clip-path="url(#ac)">
+    <path d="M30 122 Q60 110 100 120 T172 116 V190 H30 Z" fill="url(#al)"/>
+    <path d="M40 124 Q64 113 100 122 T170 118" fill="none" stroke="#C9F5EE" stroke-width="3" opacity=".8"/>
+    <ellipse cx="80" cy="140" rx="16" ry="9" fill="#fff" opacity=".45" transform="rotate(-25 80 140)"/>
+    <circle cx="118" cy="156" r="4" fill="#fff" opacity=".5"/>
+    <circle cx="104" cy="140" r="2.5" fill="#fff" opacity=".6"/>
+  </g>
+  <path d="M86 30 V74 L50 148 Q42 170 66 174 H134 Q158 170 150 148 L114 74 V30" fill="none" stroke="#EAF1F7" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="74" y="22" width="52" height="12" rx="6" fill="#EAF1F7"/>
+  </g>
+  <path d="M-100 0 A100 47 0 0 0 100 0 A100 28 0 0 1 -100 0 Z" transform="translate(100 128) rotate(-22)" fill="url(#ao)"/>
+</g></g>
+</svg>

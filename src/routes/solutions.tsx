@@ -22,6 +22,7 @@ function Solutions() {
         <ul data-stagger className="divide-y divide-line border-y border-line">
           {suiteApps.map((app) => {
             const live = app.status !== "preparation";
+            const isTest = app.status === "test";
             return (
               <li key={app.id} className="group grid gap-6 py-10 md:grid-cols-[10rem_1fr_auto] md:items-center">
                 <div className="flex items-center gap-4 md:block">
@@ -42,22 +43,24 @@ function Solutions() {
                     <h2 className="text-2xl font-bold tracking-[0.06em]">{app.name}</h2>
                     <span
                       className={
-                        live
+                        isTest
                           ? "rounded-full border border-alert/60 px-3 py-0.5 text-xs font-semibold text-alert"
+                          : live
+                          ? "rounded-full border border-line px-3 py-0.5 text-xs font-semibold text-slate"
                           : "rounded-full bg-mist px-3 py-0.5 text-xs font-medium text-slate"
                       }
                     >
                       {t.status[app.status]}
                     </span>
                   </div>
-                  <p className="mt-1 font-medium" style={{ color: live ? "#287bc1" : app.color }}>
+                  <p className="mt-1 font-medium" style={{ color: app.accent }}>
                     {t.apps[app.id].domain}
                   </p>
                   <p className="mt-3 max-w-2xl leading-relaxed text-slate">{t.apps[app.id].description}</p>
                 </div>
-                {live && (
-                  <Link to="/cellar" className="btn-primary glow-btn rounded-full">
-                    {t.solutions.discoverCellar}
+                {app.page && (
+                  <Link to={app.page} className="btn-primary glow-btn rounded-full">
+                    {t.solutions.discover} {app.name}
                   </Link>
                 )}
               </li>
