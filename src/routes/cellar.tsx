@@ -16,12 +16,12 @@ import {
   TestTubeDiagonal,
   X,
 } from "lucide-react";
-import logo from "@/assets/cellar_logo.jpg";
+import logo from "@/assets/cellar_symbol.webp";
 import { ClipTour } from "@/components/site/ClipTour";
 import { CryoBox } from "@/components/site/CryoBox";
 import { NetworkField } from "@/components/site/NetworkField";
 import { cn } from "@/lib/utils";
-import { useT } from "@/i18n";
+import { useI18n, useT } from "@/i18n";
 
 export const Route = createFileRoute("/cellar")({
   component: Cellar,
@@ -40,6 +40,7 @@ const ROADMAP_STATES = ["done", "done", "current", "next"] as const;
 
 function Cellar() {
   const t = useT();
+  const { lang } = useI18n();
   const c = t.cellar;
   const PROBLEMS = c.problems.map((x, i) => ({ ...x, icon: PROBLEM_ICONS[i]! }));
   const LEVELS = c.levels.map((x, i) => ({ ...x, icon: LEVEL_ICONS[i]! }));
@@ -78,7 +79,7 @@ function Cellar() {
             <img
               src={logo}
               alt={c.logoAlt}
-              className="float w-full [mask-image:radial-gradient(ellipse_at_center,#000_55%,transparent_75%)]"
+              className="float relative w-full p-8 drop-shadow-[0_20px_50px_rgba(106,168,222,.35)]"
             />
             <div className="glass-dark float absolute left-0 top-[12%] hidden rounded-2xl border border-white/10 px-4 py-3 [animation-delay:-2s] sm:block">
               <p className="font-mono text-lg font-medium text-cellar">−196 °C</p>
@@ -225,7 +226,8 @@ function Cellar() {
           </div>
           <div data-reveal className="overflow-hidden rounded-2xl bg-night shadow-[0_30px_60px_-30px_rgba(16,36,58,.55)]">
             <iframe
-              src={`${base}cellar-loader.html`}
+              key={lang}
+              src={`${base}cellar-loader.html?lang=${lang}`}
               title={c.loaderFrame}
               className="block aspect-[4/3] w-full border-0"
               loading="lazy"
