@@ -12,6 +12,7 @@ export function ClipTour() {
   const CLIPS = CLIP_IDS.map((id, i) => ({ id, ...t.clips.items[i]! }));
   const [active, setActive] = useState(0);
   const [chosen, setChosen] = useState(false);
+  const [progress, setProgress] = useState(0);
   const video = useRef<HTMLVideoElement>(null);
   const reduced =
     typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -21,6 +22,7 @@ export function ClipTour() {
     const v = video.current;
     if (!v || reduced) return;
     v.currentTime = 0;
+    setProgress(0);
     v.play().catch(() => {});
   }, [active, reduced]);
 
@@ -42,6 +44,7 @@ export function ClipTour() {
               }}
               className={cn(
                 "shrink-0 snap-start rounded-full border px-4 py-2 text-left transition-colors lg:rounded-md lg:border-0 lg:border-l-[3px] lg:py-3.5 lg:pl-5 lg:pr-3",
+                "relative overflow-hidden",
                 on
                   ? "border-science bg-science text-white lg:border-science lg:bg-surface"
                   : "border-line bg-surface hover:bg-surface/60 lg:border-transparent lg:bg-transparent",
@@ -53,6 +56,11 @@ export function ClipTour() {
               <span className={cn("mt-1 hidden text-sm leading-relaxed text-slate lg:block", !on && "lg:opacity-70")}>
                 {c.text}
               </span>
+              {on && !reduced && (
+                <span className="absolute inset-x-0 bottom-0 hidden h-0.5 bg-line lg:block" aria-hidden="true">
+                  <span className="block h-full bg-science transition-[width] duration-200 ease-linear" style={{ width: `${progress * 100}%` }} />
+                </span>
+              )}
             </button>
           );
         })}
@@ -77,6 +85,10 @@ export function ClipTour() {
             autoPlay={!reduced}
             controls={reduced}
             loop={chosen}
+            onTimeUpdate={(e) => {
+              const v = e.currentTarget;
+              if (v.duration) setProgress(v.currentTime / v.duration);
+            }}
             onEnded={() => {
               if (!chosen) setActive((i) => (i + 1) % CLIPS.length);
             }}
