@@ -524,12 +524,12 @@ const it: Messages = {
   },
   clips: {
     label: "Estratti di CELLAR",
-    note: "Registrazioni dell'applicazione reale, accelerate.",
+    note: "Estratti del video di presentazione di CELLAR, accelerati ×1,5.",
     items: [
-      { title: "Visualizzare i contenitori", text: "Occupazione, posti liberi e attività recenti di ogni contenitore e congelatore." },
-      { title: "Registrare una fiala", text: "Linea, passaggio, data e responsabile: la fiala prende posto nella scatola." },
-      { title: "Prelevare e tracciare", text: "Ogni prelievo viene datato e motivato, poi conservato nella cronologia." },
-      { title: "Gestire il laboratorio", text: "Avvisi, livello di azoto, cruscotto e permessi di ogni utente." },
+      { title: "Visualizzare i contenitori", text: "Dashboard, occupazione di ogni contenitore, rack e scatole a colpo d'occhio." },
+      { title: "Registrare una fiala", text: "Linea, passaggio, data e responsabile: la fiala prende il suo posto nella scatola." },
+      { title: "Prelevare e tracciare", text: "Ogni prelievo è datato, motivato, convalidato dal referente e conservato nello storico." },
+      { title: "Gestire il laboratorio", text: "Persone, gruppi e permessi per contenitore, impostazioni e registro di amministrazione." },
     ],
   },
   box: {

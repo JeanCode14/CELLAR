@@ -524,12 +524,12 @@ const es: Messages = {
   },
   clips: {
     label: "Fragmentos de CELLAR",
-    note: "Grabaciones de la aplicación real, aceleradas.",
+    note: "Extractos del vídeo de presentación de CELLAR, acelerados ×1,5.",
     items: [
-      { title: "Ver sus tanques", text: "Ocupación, plazas libres y actividad reciente de cada tanque y congelador." },
+      { title: "Ver sus tanques", text: "Panel, ocupación de cada tanque, racks y cajas de un vistazo." },
       { title: "Registrar una ampolla", text: "Línea, pase, fecha y responsable: la ampolla ocupa su lugar en la caja." },
-      { title: "Retirar y trazar", text: "Cada salida se fecha y se justifica, y queda en el historial." },
-      { title: "Dirigir el laboratorio", text: "Alertas, nivel de nitrógeno, panel de control y permisos de cada usuario." },
+      { title: "Retirar y trazar", text: "Cada salida queda fechada, justificada, validada por el referente y conservada en el historial." },
+      { title: "Dirigir el laboratorio", text: "Personas, equipos y permisos por tanque, ajustes y registro de administración." },
     ],
   },
   box: {

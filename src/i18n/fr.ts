@@ -526,12 +526,12 @@ const fr = {
   },
   clips: {
     label: "Extraits de CELLAR",
-    note: "Captures de l'application réelle, en accéléré.",
+    note: "Extraits de la vidéo de présentation de CELLAR, en accéléré ×1,5.",
     items: [
-      { title: "Visualiser ses cuves", text: "Occupation, places libres et activité récente de chaque cuve et congélateur." },
+      { title: "Visualiser ses cuves", text: "Tableau de bord, occupation de chaque cuve, racks et boîtes en un coup d'œil." },
       { title: "Enregistrer une ampoule", text: "Lignée, passage, date et responsable : l'ampoule prend sa place dans la boîte." },
-      { title: "Sortir et tracer", text: "Chaque sortie est datée et motivée, puis conservée dans l'historique." },
-      { title: "Piloter le laboratoire", text: "Alertes, niveau d'azote, tableau de bord et droits de chaque utilisateur." },
+      { title: "Sortir et tracer", text: "Chaque sortie est datée, motivée, validée par le référent, puis conservée dans l'historique." },
+      { title: "Piloter le laboratoire", text: "Personnes, équipes et droits par cuve, réglages et journal de l'administration." },
     ],
   },
   box: {

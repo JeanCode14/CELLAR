@@ -524,12 +524,12 @@ const de: Messages = {
   },
   clips: {
     label: "Ausschnitte aus CELLAR",
-    note: "Aufnahmen der echten Anwendung, beschleunigt.",
+    note: "Ausschnitte aus dem CELLAR-Präsentationsvideo, 1,5-fach beschleunigt.",
     items: [
-      { title: "Tanks im Blick", text: "Belegung, freie Plätze und letzte Aktivitäten jedes Tanks und Gefrierschranks." },
-      { title: "Eine Ampulle erfassen", text: "Zelllinie, Passage, Datum und verantwortliche Person: Die Ampulle bekommt ihren Platz in der Box." },
-      { title: "Entnehmen und nachverfolgen", text: "Jede Entnahme wird datiert und begründet und in der Historie aufbewahrt." },
-      { title: "Das Labor steuern", text: "Warnungen, Stickstoffstand, Dashboard und Rechte jedes Benutzers." },
+      { title: "Tanks im Blick", text: "Dashboard, Belegung jedes Tanks, Racks und Boxen auf einen Blick." },
+      { title: "Eine Ampulle erfassen", text: "Zelllinie, Passage, Datum und verantwortliche Person: Das Röhrchen findet seinen Platz in der Box." },
+      { title: "Entnehmen und nachverfolgen", text: "Jede Entnahme wird datiert, begründet, von der verantwortlichen Person freigegeben und in der Historie gespeichert." },
+      { title: "Das Labor steuern", text: "Personen, Teams und Rechte pro Tank, Einstellungen und Verwaltungsprotokoll." },
     ],
   },
   box: {

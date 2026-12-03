@@ -524,12 +524,12 @@ const en: Messages = {
   },
   clips: {
     label: "CELLAR clips",
-    note: "Recordings of the real app, sped up.",
+    note: "Excerpts from the CELLAR presentation video, sped up ×1.5.",
     items: [
-      { title: "View your tanks", text: "Occupancy, free slots and recent activity for every tank and freezer." },
+      { title: "View your tanks", text: "Dashboard, occupancy of each tank, racks and boxes at a glance." },
       { title: "Register a vial", text: "Cell line, passage, date and owner: the vial takes its place in the box." },
-      { title: "Remove and trace", text: "Every removal is dated and justified, then kept in the history." },
-      { title: "Run the lab", text: "Alerts, nitrogen level, dashboard and each user's permissions." },
+      { title: "Remove and trace", text: "Every withdrawal is dated, justified, approved by the referent, then kept in the history." },
+      { title: "Run the lab", text: "People, teams and per-tank permissions, settings and the administration log." },
     ],
   },
   box: {
