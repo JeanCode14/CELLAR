@@ -529,7 +529,9 @@ const it: Messages = {
       { title: "Visualizzare i contenitori", text: "Dashboard, occupazione di ogni contenitore, rack e scatole a colpo d'occhio." },
       { title: "Registrare una fiala", text: "Linea, passaggio, data e responsabile: la fiala prende il suo posto nella scatola." },
       { title: "Prelevare e tracciare", text: "Ogni prelievo è datato, motivato, convalidato dal referente e conservato nello storico." },
+      { title: "Cercare ed esportare", text: "Trovare una fiala con poche lettere, esportare in Excel e stampare le mappe delle scatole." },
       { title: "Gestire il laboratorio", text: "Persone, gruppi e permessi per contenitore, impostazioni e registro di amministrazione." },
+      { title: "Modalità scura e inglese", text: "Un'interfaccia chiara o scura, in francese o in inglese, per ogni utente." },
     ],
   },
   box: {

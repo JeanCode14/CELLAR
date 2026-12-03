@@ -529,7 +529,9 @@ const en: Messages = {
       { title: "View your tanks", text: "Dashboard, occupancy of each tank, racks and boxes at a glance." },
       { title: "Register a vial", text: "Cell line, passage, date and owner: the vial takes its place in the box." },
       { title: "Remove and trace", text: "Every withdrawal is dated, justified, approved by the referent, then kept in the history." },
+      { title: "Search and export", text: "Find a vial in a few keystrokes, export to Excel and print box maps." },
       { title: "Run the lab", text: "People, teams and per-tank permissions, settings and the administration log." },
+      { title: "Dark mode and English", text: "A light or dark interface, in French or English, for each user." },
     ],
   },
   box: {

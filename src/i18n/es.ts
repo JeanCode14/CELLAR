@@ -529,7 +529,9 @@ const es: Messages = {
       { title: "Ver sus tanques", text: "Panel, ocupación de cada tanque, racks y cajas de un vistazo." },
       { title: "Registrar una ampolla", text: "Línea, pase, fecha y responsable: la ampolla ocupa su lugar en la caja." },
       { title: "Retirar y trazar", text: "Cada salida queda fechada, justificada, validada por el referente y conservada en el historial." },
+      { title: "Buscar y exportar", text: "Encontrar una ampolla con unas pocas letras, exportar a Excel e imprimir los planos de las cajas." },
       { title: "Dirigir el laboratorio", text: "Personas, equipos y permisos por tanque, ajustes y registro de administración." },
+      { title: "Modo oscuro e inglés", text: "Una interfaz clara u oscura, en francés o en inglés, según cada usuario." },
     ],
   },
   box: {
