@@ -1,15 +1,19 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, BookX, FlaskConical, Layers, Lightbulb, Lock, Microscope, Ruler, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookX, Compass, Palette, Quote, SunMoon, Layers, Lightbulb, Lock, Microscope, Ruler, ShieldCheck, Sparkles } from "lucide-react";
 import { NetworkField } from "@/components/site/NetworkField";
 import symbol from "@/assets/cytovex_symbol.svg";
 import cellarIcon from "@/assets/cellar_icon.webp";
 import { cn } from "@/lib/utils";
+import { suiteApps } from "@/data/apps";
+import { AppMark } from "@/components/site/SuiteProgress";
 import { useT } from "@/i18n";
 
 export const Route = createFileRoute("/vision")({
   component: Vision,
 });
+
+const RULE_ICONS = [Layers, Palette, SunMoon, Compass];
 
 const VALUE_ICONS = [Microscope, ShieldCheck, Ruler, Lightbulb, Lock];
 
@@ -254,25 +258,67 @@ function Vision() {
 
       {/* Cohérence et ton */}
       <section className="border-t border-line bg-mist py-20 md:py-28">
-        <div className="wrap grid gap-14 lg:grid-cols-2">
-          <div>
-            <h2 className="text-3xl font-semibold leading-tight md:text-[2.4rem]">{tv.identityTitle}</h2>
-            <ul data-stagger className="mt-8 space-y-4">
-              {tv.rules.map((r) => (
-                <li key={r} className="flex gap-4 rounded-xl border border-line bg-surface p-5 transition-transform duration-500 hover:translate-x-1.5">
-                  <FlaskConical className="mt-0.5 h-5 w-5 shrink-0 text-teal" />
-                  <span className="leading-relaxed text-slate">{r}</span>
-                </li>
-              ))}
+        <div className="wrap grid gap-8 lg:grid-cols-[1.15fr_1fr] lg:gap-10">
+          {/* Une seule identité : la famille de logiciels, puis les règles communes */}
+          <div data-reveal className="relative overflow-hidden rounded-3xl border border-line bg-surface p-7 md:p-10">
+            <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-science/10 blur-3xl" aria-hidden="true" />
+            <h2 className="relative max-w-md text-3xl font-semibold leading-tight md:text-[2.2rem]">{tv.identityTitle}</h2>
+
+            {/* La famille : CYTOVEX relié à chaque logiciel, avec sa couleur */}
+            <div className="relative mt-8 rounded-2xl border border-white/10 bg-night p-5 md:p-6" aria-hidden="true">
+              <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl">
+                <div className="absolute -left-10 top-1/2 h-40 w-40 -translate-y-1/2 rounded-full bg-teal/20 blur-3xl" />
+              </div>
+              <div className="relative flex items-center gap-3 sm:gap-4 md:gap-6">
+                <img src={symbol} alt="" className="h-11 w-11 shrink-0 sm:h-14 sm:w-14 md:h-16 md:w-16" />
+                <span className="hidden h-px w-6 shrink-0 bg-gradient-to-r from-teal to-white/20 sm:block md:w-10" />
+                <ul className="grid min-w-0 flex-1 grid-cols-5 gap-1.5 sm:gap-2">
+                  {suiteApps.map((app, i) => (
+                    <li key={app.id} className="flex flex-col items-center gap-2" style={{ animationDelay: `${i * 120}ms` }}>
+                      <AppMark app={app} className="float h-8 w-8 text-xs sm:h-10 sm:w-10 sm:text-sm md:h-12 md:w-12" />
+                      <span className="h-1.5 w-5 rounded-full sm:w-6" style={{ background: app.color }} />
+                      <span className="hidden font-display text-[9px] font-semibold tracking-[0.06em] text-white/60 sm:block">{app.name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <ul data-stagger className="relative mt-6 divide-y divide-line">
+              {tv.rules.map((r, i) => {
+                const I = RULE_ICONS[i]!;
+                return (
+                  <li key={r} className="group flex items-center gap-4 py-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal/10 text-teal transition-all duration-500 group-hover:-rotate-6 group-hover:bg-teal group-hover:text-white">
+                      <I className="h-5 w-5" strokeWidth={1.9} />
+                    </span>
+                    <span className="flex-1 leading-relaxed text-ink/85">{r}</span>
+                    <span className="font-mono text-xs text-slate/60">{String(i + 1).padStart(2, "0")}</span>
+                  </li>
+                );
+              })}
             </ul>
           </div>
-          <div>
-            <h2 className="text-3xl font-semibold leading-tight md:text-[2.4rem]">{tv.toneTitle}</h2>
-            <dl data-stagger className="mt-8 grid gap-4 sm:grid-cols-2">
-              {tv.tone.map(([a, b]) => (
-                <div key={a} className="lift rounded-xl border border-line bg-surface p-5">
-                  <dt className="font-display text-xl font-semibold text-science">{a}</dt>
-                  <dd className="mt-1 text-slate">{b}</dd>
+
+          {/* Notre ton : chaque qualité et sa limite */}
+          <div data-reveal className="relative overflow-hidden rounded-3xl border border-white/10 bg-night p-7 text-white md:p-10">
+            <NetworkField density={0.35} />
+            <div className="pointer-events-none absolute -bottom-24 -right-16 h-72 w-72 rounded-full bg-science/30 blur-3xl" aria-hidden="true" />
+            <Quote className="pointer-events-none absolute right-6 top-6 h-24 w-24 text-white/[.06]" strokeWidth={1} aria-hidden="true" />
+            <h2 className="relative max-w-sm text-3xl font-semibold leading-tight text-white md:text-[2.2rem]">{tv.toneTitle}</h2>
+            <dl data-stagger className="relative mt-8 divide-y divide-white/10 border-y border-white/10">
+              {tv.tone.map(([a, b], i) => (
+                <div key={a} className="group grid grid-cols-[2.5rem_1fr] items-baseline gap-x-3 py-5">
+                  <span className="font-mono text-xs text-teal/80">{String(i + 1).padStart(2, "0")}</span>
+                  <div>
+                    <dt className="font-display text-2xl font-semibold text-white transition-transform duration-500 group-hover:translate-x-1.5 md:text-[1.7rem]">
+                      {a}
+                    </dt>
+                    <dd className="mt-1 flex items-center gap-3 text-white/65">
+                      <span className="h-px w-6 shrink-0 bg-gradient-to-r from-teal to-transparent transition-all duration-500 group-hover:w-10" aria-hidden="true" />
+                      {b}
+                    </dd>
+                  </div>
                 </div>
               ))}
             </dl>
