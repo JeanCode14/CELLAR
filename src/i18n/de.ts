@@ -529,7 +529,9 @@ const de: Messages = {
       { title: "Tanks im Blick", text: "Dashboard, Belegung jedes Tanks, Racks und Boxen auf einen Blick." },
       { title: "Eine Ampulle erfassen", text: "Zelllinie, Passage, Datum und verantwortliche Person: Das Röhrchen findet seinen Platz in der Box." },
       { title: "Entnehmen und nachverfolgen", text: "Jede Entnahme wird datiert, begründet, von der verantwortlichen Person freigegeben und in der Historie gespeichert." },
+      { title: "Suchen und exportieren", text: "Ein Röhrchen mit wenigen Buchstaben finden, nach Excel exportieren und Boxpläne drucken." },
       { title: "Das Labor steuern", text: "Personen, Teams und Rechte pro Tank, Einstellungen und Verwaltungsprotokoll." },
+      { title: "Dunkelmodus und Englisch", text: "Eine helle oder dunkle Oberfläche, auf Französisch oder Englisch, je nach Person." },
     ],
   },
   box: {

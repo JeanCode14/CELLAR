@@ -531,7 +531,9 @@ const fr = {
       { title: "Visualiser ses cuves", text: "Tableau de bord, occupation de chaque cuve, racks et boîtes en un coup d'œil." },
       { title: "Enregistrer une ampoule", text: "Lignée, passage, date et responsable : l'ampoule prend sa place dans la boîte." },
       { title: "Sortir et tracer", text: "Chaque sortie est datée, motivée, validée par le référent, puis conservée dans l'historique." },
+      { title: "Rechercher et exporter", text: "Retrouver une ampoule en quelques lettres, exporter en Excel et imprimer les plans de boîtes." },
       { title: "Piloter le laboratoire", text: "Personnes, équipes et droits par cuve, réglages et journal de l'administration." },
+      { title: "Mode sombre et anglais", text: "Une interface claire ou sombre, en français ou en anglais, selon chaque utilisateur." },
     ],
   },
   box: {

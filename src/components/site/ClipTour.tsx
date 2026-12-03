@@ -4,7 +4,7 @@ import { useT } from "@/i18n";
 
 const base = import.meta.env.BASE_URL;
 
-const CLIP_IDS = ["visualiser", "enregistrer", "sortir", "piloter"] as const;
+const CLIP_IDS = ["visualiser", "enregistrer", "sortir", "rechercher", "piloter", "sombre"] as const;
 
 /** Extraits de l'application CELLAR, lus en accéléré et enchaînés automatiquement. */
 export function ClipTour() {
