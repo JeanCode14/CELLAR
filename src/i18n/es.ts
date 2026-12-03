@@ -129,7 +129,7 @@ const es: Messages = {
     titleAccent: "los laboratorios",
     title2: ".",
     lead: "CYTOVEX desarrolla software para las ciencias de la vida: herramientas modernas y fiables para gestionar muestras, existencias, equipos y datos.",
-    ctaCellar: "Descubrir CELLAR",
+    ctaRange: "Descubrir la gama CYTOVEX",
     ctaContact: "Contáctenos",
     aboutTitle: "La tecnología al servicio de la investigación.",
     about1:
@@ -569,6 +569,8 @@ const es: Messages = {
     ],
     valuesTitle: "Cinco compromisos, en cada programa.",
     valuesLabel: "Nuestros compromisos",
+    prevValue: "Compromiso anterior",
+    nextValue: "Compromiso siguiente",
     of: "de",
     values: [
       {

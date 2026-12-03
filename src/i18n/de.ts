@@ -129,7 +129,7 @@ const de: Messages = {
     titleAccent: "Labore",
     title2: ".",
     lead: "CYTOVEX entwickelt Software für die Life Sciences: moderne, zuverlässige Werkzeuge zur Verwaltung von Proben, Beständen, Geräten und Daten.",
-    ctaCellar: "CELLAR entdecken",
+    ctaRange: "Die CYTOVEX-Produktreihe entdecken",
     ctaContact: "Kontakt aufnehmen",
     aboutTitle: "Technologie im Dienst der Forschung.",
     about1:
@@ -569,6 +569,8 @@ const de: Messages = {
     ],
     valuesTitle: "Fünf Verpflichtungen, in jeder Software.",
     valuesLabel: "Unsere Verpflichtungen",
+    prevValue: "Vorherige Verpflichtung",
+    nextValue: "Nächste Verpflichtung",
     of: "von",
     values: [
       {

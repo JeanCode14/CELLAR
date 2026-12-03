@@ -131,7 +131,7 @@ const fr = {
     titleAccent: "les laboratoires",
     title2: ".",
     lead: "CYTOVEX édite des logiciels pour les sciences du vivant : des outils modernes et fiables pour gérer les échantillons, les stocks, les équipements et les données.",
-    ctaCellar: "Découvrir CELLAR",
+    ctaRange: "Découvrir la gamme CYTOVEX",
     ctaContact: "Nous contacter",
     aboutTitle: "Mettre la technologie au service de la recherche.",
     about1:
@@ -571,6 +571,8 @@ const fr = {
     ],
     valuesTitle: "Cinq engagements, dans chaque logiciel.",
     valuesLabel: "Nos engagements",
+    prevValue: "Engagement précédent",
+    nextValue: "Engagement suivant",
     of: "sur",
     values: [
       {

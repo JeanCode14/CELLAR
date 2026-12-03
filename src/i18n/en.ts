@@ -129,7 +129,7 @@ const en: Messages = {
     titleAccent: "laboratories",
     title2: ".",
     lead: "CYTOVEX builds software for the life sciences: modern, reliable tools to manage samples, stock, equipment and data.",
-    ctaCellar: "Discover CELLAR",
+    ctaRange: "Discover the CYTOVEX range",
     ctaContact: "Contact us",
     aboutTitle: "Putting technology to work for research.",
     about1:
@@ -569,6 +569,8 @@ const en: Messages = {
     ],
     valuesTitle: "Five commitments, in every product.",
     valuesLabel: "Our commitments",
+    prevValue: "Previous commitment",
+    nextValue: "Next commitment",
     of: "of",
     values: [
       {
