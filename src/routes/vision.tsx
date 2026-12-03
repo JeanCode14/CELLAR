@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookX, FlaskConical, Layers, Lightbulb, Lock, Microscope, Ruler, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookX, FlaskConical, Layers, Lightbulb, Lock, Microscope, Ruler, ShieldCheck, Sparkles } from "lucide-react";
 import { NetworkField } from "@/components/site/NetworkField";
 import symbol from "@/assets/cytovex_symbol.svg";
 import cellarIcon from "@/assets/cellar_icon.webp";
@@ -164,16 +164,89 @@ function Vision() {
           <div
             id="value-panel"
             role="tabpanel"
-            className="relative hidden min-h-[18rem] flex-col justify-end overflow-hidden lg:flex rounded-2xl bg-gradient-to-br from-science to-[#1b5a92] p-8 text-white md:p-12"
+            className="relative hidden min-h-[24rem] overflow-hidden rounded-3xl border border-white/10 bg-night text-white shadow-[0_40px_80px_-40px_rgba(16,36,58,.8)] lg:grid lg:grid-cols-[15rem_1fr]"
           >
-            <NetworkField density={0.5} />
-            <v.icon className="absolute right-8 top-8 h-24 w-24 text-white/10 md:h-32 md:w-32" strokeWidth={1.2} aria-hidden="true" />
-            <div key={active} className="relative animate-in fade-in slide-in-from-bottom-3 duration-500">
-              <p className="text-sm font-semibold text-white/70">
-                {active + 1} {tv.of} {VALUES.length}
-              </p>
-              <h3 className="mt-2 text-3xl font-semibold text-white md:text-4xl">{v.name}</h3>
-              <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/85">{v.text}</p>
+            {/* Habillage : halos de couleur, réseau d'atomes, grille fine et icône géante en filigrane */}
+            <div className="pointer-events-none absolute -left-24 -top-28 h-80 w-80 rounded-full bg-science/45 blur-3xl" aria-hidden="true" />
+            <div className="pointer-events-none absolute -bottom-32 right-10 h-80 w-80 rounded-full bg-teal/25 blur-3xl" aria-hidden="true" />
+            <div
+              className="pointer-events-none absolute inset-0 opacity-[.07] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(ellipse_at_70%_50%,#000_20%,transparent_75%)]"
+              aria-hidden="true"
+            />
+            <NetworkField density={0.45} />
+            <v.icon key={`ghost-${active}`} className="animate-in fade-in zoom-in-90 pointer-events-none absolute -bottom-10 -right-8 h-64 w-64 text-white/[.05] duration-700" strokeWidth={1} aria-hidden="true" />
+
+            {/* Colonne de gauche : l'icône en orbite */}
+            <div className="relative flex items-center justify-center border-r border-white/10 p-8">
+              <div className="relative h-40 w-40">
+                <span className="absolute inset-0 rounded-full border border-white/10" aria-hidden="true" />
+                <span className="absolute inset-4 animate-[spin_18s_linear_infinite] rounded-full border border-dashed border-teal/40" aria-hidden="true">
+                  <span className="absolute -top-1 left-1/2 h-2 w-2 -translate-x-1/2 rounded-full bg-teal shadow-[0_0_12px_#25b7a5]" />
+                </span>
+                <span className="absolute inset-9 animate-[spin_11s_linear_infinite_reverse] rounded-full border border-science/50" aria-hidden="true">
+                  <span className="absolute -bottom-1 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-[#8fc4ef]" />
+                </span>
+                <span
+                  key={`ic-${active}`}
+                  className="animate-in fade-in zoom-in-75 absolute inset-[3.25rem] flex items-center justify-center rounded-2xl bg-gradient-to-br from-teal to-science shadow-[0_12px_30px_-8px_rgba(37,183,165,.7)] duration-500"
+                >
+                  <v.icon className="h-8 w-8 text-white" strokeWidth={1.8} />
+                </span>
+              </div>
+            </div>
+
+            {/* Colonne de droite : le texte, la progression et la navigation */}
+            <div className="relative flex flex-col justify-between gap-8 p-10 xl:p-12">
+              <div key={active} className="animate-in fade-in slide-in-from-bottom-3 duration-500">
+                <p className="flex items-center gap-3 font-mono text-sm text-white/55">
+                  <span className="text-teal">{String(active + 1).padStart(2, "0")}</span>
+                  <span className="h-px w-8 bg-white/25" aria-hidden="true" />
+                  {String(VALUES.length).padStart(2, "0")}
+                </p>
+                <h3 className="mt-4 text-3xl font-semibold text-white md:text-4xl">{v.name}</h3>
+                <p className="mt-2 font-display text-lg text-teal">{v.short}</p>
+                <p className="mt-5 max-w-xl border-l-2 border-teal/50 pl-5 text-lg leading-relaxed text-white/80">{v.text}</p>
+              </div>
+
+              <div className="flex items-center justify-between gap-6">
+                <div className="flex flex-1 gap-2" aria-hidden="true">
+                  {VALUES.map((val, i) => (
+                    <button
+                      key={val.name}
+                      type="button"
+                      tabIndex={-1}
+                      onClick={() => setActive(i)}
+                      className="group h-6 flex-1 py-2.5"
+                      title={val.name}
+                    >
+                      <span className="block h-1 overflow-hidden rounded-full bg-white/15">
+                        <span
+                          className="block h-full rounded-full bg-gradient-to-r from-science to-teal transition-all duration-500"
+                          style={{ width: i < active ? "100%" : i === active ? "100%" : "0%", opacity: i === active ? 1 : 0.45 }}
+                        />
+                      </span>
+                    </button>
+                  ))}
+                </div>
+                <div className="flex gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setActive((active + VALUES.length - 1) % VALUES.length)}
+                    aria-label={tv.prevValue}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white/80 transition-colors hover:border-teal hover:text-teal"
+                  >
+                    <ArrowLeft className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setActive((active + 1) % VALUES.length)}
+                    aria-label={tv.nextValue}
+                    className="flex h-10 w-10 items-center justify-center rounded-full bg-teal text-night transition-transform hover:scale-105"
+                  >
+                    <ArrowRight className="h-4 w-4" />
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
         </div>

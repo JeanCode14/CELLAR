@@ -31,8 +31,8 @@ function Home() {
               {t.home.lead}
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <Link to="/cellar" className="btn-primary glow-btn rounded-full">
-                {t.home.ctaCellar}
+              <Link to="/solutions" className="btn-primary glow-btn rounded-full">
+                {t.home.ctaRange}
               </Link>
               <Link to="/contact" className="btn-ghost-dark rounded-full">
                 {t.home.ctaContact}
