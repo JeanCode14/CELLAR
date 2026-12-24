@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import { useI18n, useT } from "@/i18n";
 
 /*
- * Sections communes aux pages des logiciels (RÉACTALIS, ANOVALIS), sur le modèle de la page CELLAR.
+ * Sections communes aux pages des logiciels (RÉACTALIS, ANOVALIS, PROTOCALIS), sur le modèle de la page CELLAR.
  * Chaque page fournit ses textes, ses icônes et sa couleur ; la mise en page reste identique.
  */
 

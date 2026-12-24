@@ -3,6 +3,7 @@ import {
   BarChart3,
   Calculator,
   ClipboardCheck,
+  Dices,
   FileText,
   HelpCircle,
   Link2,
@@ -54,7 +55,7 @@ function Anovalis() {
               >
                 {a.seeDemo}
               </button>
-              <span className="rounded-full border border-white/25 px-3 py-1 text-xs font-semibold text-white/75">{t.status.conception}</span>
+              <span className="rounded-full border border-white/25 px-3 py-1 text-xs font-semibold text-white/75">{t.status.prototype}</span>
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-[460px] animate-in fade-in zoom-in-95 duration-1000">
@@ -86,14 +87,14 @@ function Anovalis() {
       <FeaturesSection
         title={a.featuresTitle}
         features={a.features}
-        icons={[HelpCircle, ClipboardCheck, BarChart3, PenLine, Link2, Calculator]}
+        icons={[HelpCircle, ClipboardCheck, BarChart3, PenLine, Link2, Calculator, Sigma, Dices, FileText]}
         accent={ACCENT}
         compare={{ caption: a.compareCaption, need: a.compareNeed, old: a.compareOld, name: "ANOVALIS", rows: a.compareRows }}
       />
 
       <LoaderSection file="anovalis-loader.html" title={a.loaderTitle} lead={a.loaderLead} hint={a.loaderHint} frameTitle={a.loaderFrame} />
 
-      <RoadmapSection title={a.roadmapTitle} lead={a.roadmapLead} cta={a.roadmapCta} steps={a.roadmap} states={["done", "next", "next", "next"]} />
+      <RoadmapSection title={a.roadmapTitle} lead={a.roadmapLead} cta={a.roadmapCta} steps={a.roadmap} states={["done", "current", "next", "next"]} />
     </>
   );
 }

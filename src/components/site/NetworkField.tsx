@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
  * Fond animé « réseau moléculaire » : des particules dérivent lentement et se relient
  * quand elles sont proches, comme des données qui circulent. Utilisé sur les bandeaux bleu nuit.
  */
-export function NetworkField({ density = 1, tone = "brand" }: { density?: number; tone?: "brand" | "frost" | "violet" }) {
+export function NetworkField({ density = 1, tone = "brand" }: { density?: number; tone?: "brand" | "frost" | "violet" | "coral" }) {
   const ref = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
@@ -24,7 +24,9 @@ export function NetworkField({ density = 1, tone = "brand" }: { density?: number
         ? ["#cfe8fb", "#9ccaef", "#ffffff"]
         : tone === "violet"
           ? ["#a592e8", "#c3b8f2", "#25b7a5"]
-          : ["#25b7a5", "#287bc1", "#8fe3d6"];
+          : tone === "coral"
+            ? ["#f07892", "#3b9be3", "#a9d3f2"]
+            : ["#25b7a5", "#287bc1", "#8fe3d6"];
 
     function size() {
       w = cv!.clientWidth;

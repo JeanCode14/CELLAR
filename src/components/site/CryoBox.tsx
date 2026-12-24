@@ -129,7 +129,7 @@ export function CryoBox() {
                 <span className="text-[#8ea3bb]">{t.box.occupied} · {100 - count} {t.box.free}</span>
               </p>
               <span className="flex items-center gap-2 text-xs text-[#8ea3bb]">
-                <span className="h-2.5 w-2.5 rounded-sm bg-[#3b78c2]" /> {t.box.cells}
+                <span className="h-2.5 w-2.5 rounded-sm bg-[#6aa8de]" /> {t.box.cells}
               </span>
             </div>
             <div className="mt-4 grid grid-cols-10 gap-1 sm:gap-1.5">
@@ -146,13 +146,14 @@ export function CryoBox() {
                     }}
                     aria-label={a ? `${t.box.position} ${i + 1} : ${name(a.ligne)} P${a.passage}` : `${t.box.position} ${i + 1} : ${t.box.free1}`}
                     className={cn(
-                      "flex aspect-square items-center justify-center rounded-md text-[10px] font-semibold transition-all duration-300 sm:text-xs",
+                      "flex aspect-square min-w-0 flex-col items-center overflow-hidden justify-center rounded-md text-[10px] font-semibold transition-all duration-300 sm:text-xs",
                       a
-                        ? "cursor-pointer bg-[#3b78c2] text-white hover:bg-[#4b8ad6]"
+                        ? "cursor-pointer bg-[#6aa8de] text-[#10243a] hover:bg-[#8cc0ec]"
                         : "border border-[#24384f] text-[#5d7189]",
-                      on && "scale-110 bg-[#4b8ad6] ring-2 ring-[#e7b04a] ring-offset-2 ring-offset-[#101e33]",
+                      on && "scale-110 bg-[#8cc0ec] ring-2 ring-[#e7b04a] ring-offset-2 ring-offset-[#101e33]",
                     )}
                   >
+                    {a && <span className="hidden max-w-full truncate px-0.5 text-[9px] leading-tight sm:block">{name(a.ligne)}</span>}
                     {i + 1}
                   </button>
                 );
@@ -166,8 +167,8 @@ export function CryoBox() {
           {/* Détails de l'ampoule */}
           <div key={sel} className="animate-in fade-in slide-in-from-bottom-2 rounded-xl border border-[#24384f] bg-[#101e33] p-5 duration-500">
             <div className="flex items-center justify-between">
-              <p className="font-semibold text-[#f08a7d]">{t.box.details}</p>
-              <p className="font-semibold text-[#f08a7d]">{t.box.position} {pos}</p>
+              <p className="font-semibold text-[#6aa8de]">{t.box.details}</p>
+              <p className="font-semibold text-[#6aa8de]">{t.box.position} {pos}</p>
             </div>
             {amp && (
               <dl className="mt-3 divide-y divide-[#1c2d44] text-sm">

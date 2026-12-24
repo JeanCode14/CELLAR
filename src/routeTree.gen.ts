@@ -15,6 +15,7 @@ import { Route as CellarRouteImport } from './routes/cellar'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
+import { Route as ProtocalisRouteImport } from './routes/protocalis'
 import { Route as ReactalisRouteImport } from './routes/reactalis'
 import { Route as SolutionsRouteImport } from './routes/solutions'
 import { Route as SupportRouteImport } from './routes/support'
@@ -50,6 +51,11 @@ const MentionsLegalesRoute = MentionsLegalesRouteImport.update({
   path: '/mentions-legales',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProtocalisRoute = ProtocalisRouteImport.update({
+  id: '/protocalis',
+  path: '/protocalis',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ReactalisRoute = ReactalisRouteImport.update({
   id: '/reactalis',
   path: '/reactalis',
@@ -78,6 +84,7 @@ export interface FileRoutesByFullPath {
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/protocalis': typeof ProtocalisRoute
   '/reactalis': typeof ReactalisRoute
   '/solutions': typeof SolutionsRoute
   '/support': typeof SupportRoute
@@ -90,6 +97,7 @@ export interface FileRoutesByTo {
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/protocalis': typeof ProtocalisRoute
   '/reactalis': typeof ReactalisRoute
   '/solutions': typeof SolutionsRoute
   '/support': typeof SupportRoute
@@ -103,6 +111,7 @@ export interface FileRoutesById {
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
   '/mentions-legales': typeof MentionsLegalesRoute
+  '/protocalis': typeof ProtocalisRoute
   '/reactalis': typeof ReactalisRoute
   '/solutions': typeof SolutionsRoute
   '/support': typeof SupportRoute
@@ -117,6 +126,7 @@ export interface FileRouteTypes {
     | '/confidentialite'
     | '/contact'
     | '/mentions-legales'
+    | '/protocalis'
     | '/reactalis'
     | '/solutions'
     | '/support'
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/confidentialite'
     | '/contact'
     | '/mentions-legales'
+    | '/protocalis'
     | '/reactalis'
     | '/solutions'
     | '/support'
@@ -141,6 +152,7 @@ export interface FileRouteTypes {
     | '/confidentialite'
     | '/contact'
     | '/mentions-legales'
+    | '/protocalis'
     | '/reactalis'
     | '/solutions'
     | '/support'
@@ -154,6 +166,7 @@ export interface RootRouteChildren {
   ConfidentialiteRoute: typeof ConfidentialiteRoute
   ContactRoute: typeof ContactRoute
   MentionsLegalesRoute: typeof MentionsLegalesRoute
+  ProtocalisRoute: typeof ProtocalisRoute
   ReactalisRoute: typeof ReactalisRoute
   SolutionsRoute: typeof SolutionsRoute
   SupportRoute: typeof SupportRoute
@@ -204,6 +217,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MentionsLegalesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/protocalis': {
+      id: '/protocalis'
+      path: '/protocalis'
+      fullPath: '/protocalis'
+      preLoaderRoute: typeof ProtocalisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/reactalis': {
       id: '/reactalis'
       path: '/reactalis'
@@ -242,6 +262,7 @@ const rootRouteChildren: RootRouteChildren = {
   ConfidentialiteRoute: ConfidentialiteRoute,
   ContactRoute: ContactRoute,
   MentionsLegalesRoute: MentionsLegalesRoute,
+  ProtocalisRoute: ProtocalisRoute,
   ReactalisRoute: ReactalisRoute,
   SolutionsRoute: SolutionsRoute,
   SupportRoute: SupportRoute,

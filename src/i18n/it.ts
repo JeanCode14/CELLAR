@@ -12,7 +12,8 @@ const it: Messages = {
     "/contact": "Contatti — CYTOVEX",
     "/mentions-legales": "Note legali — CYTOVEX",
     "/confidentialite": "Informativa sulla privacy — CYTOVEX",
-    description: "CYTOVEX, produttore di soluzioni software per le scienze della vita. Software: CELLAR, RÉACTALIS e ANOVALIS.",
+    description: "CYTOVEX, editore di soluzioni software per le scienze della vita. Software: CELLAR, RÉACTALIS, ANOVALIS e PROTOCALIS.",
+    "/protocalis": "PROTOCALIS — Schemi e protocolli sperimentali | CYTOVEX",
   },
   nav: {
     home: "Home",
@@ -34,7 +35,7 @@ const it: Messages = {
     test: "In fase di test",
     disponible: "Disponibile",
     preparation: "In preparazione",
-    prototype: "Primo prototipo",
+    prototype: "Prototipo funzionante",
     conception: "In progettazione",
   },
   apps: {
@@ -48,17 +49,25 @@ const it: Messages = {
     },
     reactalis: {
       domain: "Reagenti e materiali di consumo",
-      description: "I reagenti e i materiali di consumo del laboratorio: lotti, date di scadenza, zone di stoccaggio e avvisi prima dell'esaurimento.",
-      points: ["Lotti, scadenze e zone L0, L1, L2…", "Avvisi prima dell'esaurimento", "Il primo a scadere esce per primo"],
-      now: "Un primo prototipo funziona: prodotti, lotti, movimenti e avvisi.",
+      description: "I reagenti e i materiali di consumo del laboratorio: lotti, scadenze, zone, ordini e inventari, con un avviso prima dell'esaurimento.",
+      points: [
+      "Lotti, scadenze e zone L0, L1, L2…",
+      "Codici a barre, etichette QR e inventario guidato",
+      "Ordini e riassortimento in base al consumo reale"
+    ],
+      now: "Un prototipo completo funziona in francese e in inglese, dall'ordine alle statistiche.",
       next: "Test in laboratorio.",
     },
     anovalis: {
       domain: "Statistica per la biologia",
-      description: "Scegliere il test giusto, verificarne le condizioni e preparare la figura, la didascalia e il paragrafo Metodi.",
-      points: ["Il test adatto ai tuoi dati, spiegato", "Condizioni di applicazione verificate", "Figura, didascalia e paragrafo Metodi"],
-      now: "Il capitolato è scritto.",
-      next: "Un prototipo per convalidare il motore di calcolo.",
+      description: "Scegliere il test giusto, verificarne le condizioni e preparare la figura, la didascalia, il paragrafo Metodi e il rapporto.",
+      points: [
+      "Il test adatto ai tuoi dati, spiegato",
+      "ANOVA, regressioni, sopravvivenza, dose-risposta, curve ROC",
+      "Tavole di figure, rapporto Word e risultati Excel"
+    ],
+      now: "Un prototipo completo funziona in francese e in inglese. I suoi calcoli sono confrontati con quelli di SciPy e statsmodels.",
+      next: "Test in laboratorio.",
     },
     equip: {
       domain: "Strumenti e manutenzione",
@@ -73,6 +82,17 @@ const it: Messages = {
       points: ["Dati collegati ai campioni tramite un semplice codice", "Accesso protetto e permessi per utente", "Quadro normativo studiato fin dalla progettazione"],
       now: "L'esigenza è individuata, il quadro normativo è in esame.",
       next: "Verificare la normativa prima di qualsiasi progettazione.",
+    },
+    protocalis: {
+      "domain": "Schemi e protocolli",
+      "description": "Descrivere un esperimento passo dopo passo: lo schema si disegna, il protocollo si scrive e il bancone si prepara.",
+      "points": [
+        "Schema e protocollo dagli stessi passaggi",
+        "Coltura cellulare, animali, biologia molecolare e altro",
+        "Più di 1.200 disegni scientifici liberi"
+      ],
+      "now": "Un prototipo completo funziona in francese e in inglese, dall'idea dell'esperimento all'esportazione Word.",
+      "next": "Test in laboratorio."
     },
   },
   progress: {
@@ -93,7 +113,7 @@ const it: Messages = {
     "seeAll": "Vedi tutti i nostri software"
   },
   network: {
-    title: "CYTOVEX al centro, collegato ai suoi software: CELLAR, RÉACTALIS e ANOVALIS, poi EQUIP e DATA in preparazione.",
+    title: "CYTOVEX al centro, collegato ai suoi software: CELLAR, RÉACTALIS, ANOVALIS e PROTOCALIS, poi EQUIP e DATA in preparazione.",
     discover: "Scopri",
   },
   marquee: [
@@ -107,6 +127,7 @@ const it: Messages = {
     "Dati scientifici",
     "Tracciabilità",
     "Statistica",
+    "Protocolli",
   ],
   footer: {
     tagline: "Produttore di soluzioni software per le scienze della vita.",
@@ -128,7 +149,7 @@ const it: Messages = {
     title1: "Soluzioni digitali pensate per ",
     titleAccent: "i laboratori",
     title2: ".",
-    lead: "CYTOVEX sviluppa software per le scienze della vita: strumenti moderni e affidabili per gestire campioni, scorte, strumentazione e dati.",
+    lead: "CYTOVEX sviluppa software per le scienze della vita: strumenti moderni e affidabili per gestire campioni e scorte, preparare gli esperimenti e analizzare i risultati.",
     ctaRange: "Scopri la gamma CYTOVEX",
     ctaContact: "Contattaci",
     aboutTitle: "La tecnologia al servizio della ricerca.",
@@ -169,13 +190,13 @@ const it: Messages = {
     title1: "Ogni campione congelato, ",
     titleAccent: "ritrovato",
     title2: " in pochi secondi.",
-    lead: "CELLAR (Cell Entry, Location and Archive Register) è il registro digitale dei tuoi contenitori di azoto liquido e congelatori: cellule, campioni e reagenti localizzati nella posizione esatta.",
+    lead: "CELLAR (Cell Entry, Location, Archive Register) è il registro digitale dei tuoi contenitori di azoto liquido e congelatori: cellule, campioni e reagenti localizzati nella posizione esatta.",
     seeApp: "Vedi l'applicazione",
-    logoAlt: "Logo CELLAR: un vortice di brina attorno alla lettera C, con un fiocco di neve",
+    logoAlt: "Logo CELLAR: una C rotonda, come un contenitore visto dall'alto, attorno a un fiocco di neve con una cellula al centro",
     liquidNitrogen: "Azoto liquido",
     freezer: "Congelatore",
     actionTitle: "CELLAR in azione.",
-    actionLead: "Quattro momenti di tutti i giorni, filmati nell'applicazione.",
+    actionLead: "Sei momenti di tutti i giorni, filmati nell'applicazione.",
     problemTitle: "La crioconservazione merita di meglio di un quaderno.",
     problemLead: "In molti laboratori, ritrovare un campione congelato dipende ancora dalla memoria del team.",
     problems: [
@@ -188,7 +209,7 @@ const it: Messages = {
     levels: [
       { title: "Conservazione", text: "Contenitore di azoto, congelatore a −80 °C o −20 °C" },
       { title: "Rack", text: "I ripiani e i canister di ogni strumento" },
-      { title: "Scatola", text: "Scatole numerate 9×9 o 10×10" },
+      { title: "Scatola", text: "Scatole numerate 5×5, 9×9 o 10×10" },
       { title: "Posizione", text: "La casella esatta della provetta" },
       { title: "Campione", text: "Contenuto, passaggio, data, responsabile" },
     ],
@@ -202,7 +223,7 @@ const it: Messages = {
       { title: "Tracciabilità completa", text: "Ingressi, prelievi e scongelamenti restano archiviati." },
       { title: "Ricerca istantanea", text: "Una linea cellulare, un reagente, una data: il risultato appare con la sua posizione." },
       { title: "Campioni più protetti", text: "Sapere dove cercare prima di aprire significa meno esposizione al riscaldamento." },
-      { title: "Pensato per il bancone", text: "Un'interfaccia visiva che riproduce le scatole che maneggi." },
+      { title: "Pensato per il bancone", text: "Il nome di ogni fiala si legge nella sua casella, le posizioni libere vengono proposte e solo il nome è obbligatorio." },
     ],
     compareCaption: "Confronto tra un quaderno o un foglio di calcolo e CELLAR",
     compareNeed: "Ciò di cui il laboratorio ha bisogno",
@@ -217,7 +238,7 @@ const it: Messages = {
     yes: "Sì",
     no: "No",
     loaderTitle: "La schermata di avvio di CELLAR.",
-    loaderLead: "Mentre l'applicazione legge i tuoi contenitori e carica i tuoi rack, il vortice di brina prende forma, il fiocco brilla e scende la neve.",
+    loaderLead: "Mentre l'applicazione legge i tuoi contenitori e carica i tuoi rack, il contenitore si disegna, il fiocco cresce dal suo nucleo, poi appare il nome.",
     loaderHint: "Usa «Riproduci» per rivedere l'animazione.",
     loaderFrame: "Schermata di avvio animata di CELLAR",
     roadmapTitle: "A che punto è CELLAR.",
@@ -339,7 +360,19 @@ const it: Messages = {
       {
         "title": "Niente da installare",
         "text": "Un solo file, i dati in una cartella condivisa del laboratorio e un backup al giorno."
-      }
+      },
+    {
+      "title": "Codici a barre ed etichette QR",
+      "text": "Una scansione riconosce il prodotto, il lotto e la scadenza, alla ricezione e al prelievo."
+    },
+    {
+      "title": "Ordini e riassortimento",
+      "text": "La quantità da ordinare è calcolata in base al tuo consumo, poi la richiesta viene approvata e seguita."
+    },
+    {
+      "title": "Sicurezza chimica",
+      "text": "Pittogrammi, schede di sicurezza, prodotti CMR e stoccaggi incompatibili vengono segnalati."
+    }
     ],
     "compareCaption": "Confronto tra un foglio di calcolo e RÉACTALIS",
     "compareNeed": "Ciò di cui il laboratorio ha bisogno",
@@ -356,11 +389,11 @@ const it: Messages = {
     "loaderHint": "Usa «Riproduci» per rivedere l'animazione.",
     "loaderFrame": "Schermata di avvio animata di RÉACTALIS",
     "roadmapTitle": "A che punto è RÉACTALIS.",
-    "roadmapLead": "Un primo prototipo funziona già: prodotti, lotti, zone, movimenti e avvisi. Sarà testato in laboratorio prima della commercializzazione.",
+    "roadmapLead": "Il prototipo copre già tutto il percorso: ricezione, scorte, ordini, inventario, soluzioni preparate in laboratorio e statistiche. Sarà testato in laboratorio prima della commercializzazione.",
     "roadmapCta": "Partecipa ai test",
     "roadmap": [
       "Progettazione",
-      "Primo prototipo",
+      "Prototipo",
       "Fase di test in laboratorio",
       "Commercializzazione"
     ]
@@ -370,7 +403,7 @@ const it: Messages = {
     "title1": "Il test statistico giusto, ",
     "titleAccent": "spiegato",
     "title2": " e pronto da pubblicare.",
-    "lead": "ANOVALIS è un assistente statistico per biologi: aiuta a scegliere il test adatto ai tuoi dati, ne verifica le condizioni di applicazione e prepara il grafico, la didascalia e il paragrafo Metodi.",
+    "lead": "ANOVALIS è un assistente statistico per i biologi: aiuta a scegliere il test adatto ai tuoi dati, ne verifica le condizioni, poi prepara il grafico, la didascalia, il paragrafo Metodi e il rapporto.",
     "seeDemo": "Prova la scelta del test",
     "symbolAlt": "Simbolo di ANOVALIS: una A a forma di lambda, tre barre e un'orbita",
     "chipP": "p = 0,003",
@@ -398,7 +431,7 @@ const it: Messages = {
     "flow": [
       {
         "title": "Dati",
-        "text": "Una tabella importata o i campioni di un altro software CYTOVEX"
+        "text": "Una tabella inserita, incollata da Excel o importata, oppure una piastra da 96 o 384 pozzetti"
       },
       {
         "title": "Domanda",
@@ -441,13 +474,13 @@ const it: Messages = {
         "Sì",
         "No, o non ne sono sicuro"
       ],
-      "q4hint": "ANOVALIS lo verificherà per te, per esempio con il test di Shapiro-Wilk.",
+      "q4hint": "ANOVALIS lo verifica per te, per esempio con il test di Shapiro-Wilk.",
       "result": "Test proposto",
       "posthoc": "Confronti a coppie",
       "methods": "Per la sezione Metodi",
       "methodsTpl": "Analisi statistica: {test} (α = 0,05).",
       "methodsPosthocTpl": "Analisi statistica: {test} (α = 0,05), seguita da confronti a coppie ({posthoc}).",
-      "note": "Dimostrazione indicativa: ANOVALIS terrà conto anche della numerosità dei campioni e dell'uguaglianza delle varianze.",
+      "note": "Dimostrazione indicativa: l'applicazione tiene conto anche della numerosità dei campioni e dell'uguaglianza delle varianze.",
       "tests": {
         "welch": "test t di Welch",
         "pairedT": "test t per dati appaiati",
@@ -482,21 +515,33 @@ const it: Messages = {
         "text": "Normalità, varianze e appaiamento controllati prima di ogni calcolo."
       },
       {
-        "title": "Il grafico adatto",
-        "text": "Una figura coerente con il test scelto, pronta per un articolo."
-      },
+      "title": "Grafici da pubblicare",
+      "text": "Violini, sopravvivenza, mappe di calore, volcano e forest plot e tavole di figure, esportati come immagine o vettoriale."
+    },
       {
         "title": "Metodi e didascalia scritti",
         "text": "Un paragrafo Metodi e una didascalia della figura pronti da rileggere."
       },
       {
-        "title": "Collegato alla suite",
-        "text": "ANOVALIS legge i codici dei campioni di CELLAR e i lotti di RÉACTALIS, senza mai modificarli."
-      },
+      "title": "Collegato a PROTOCALIS",
+      "text": "Il piano sperimentale di PROTOCALIS si esporta come tabella, una colonna per gruppo, pronta per ANOVALIS."
+    },
       {
-        "title": "Calcoli di riferimento",
-        "text": "Il motore si basa su SciPy e statsmodels, le librerie scientifiche di riferimento."
-      }
+      "title": "Calcoli verificati",
+      "text": "I risultati sono confrontati con quelli di SciPy e statsmodels, le librerie scientifiche di riferimento."
+    },
+    {
+      "title": "Tutte le analisi comuni",
+      "text": "ANOVA a uno, due o tre fattori, sopravvivenza, contingenza, regressioni, dose-risposta e modelli misti."
+    },
+    {
+      "title": "Pianificare prima di sperimentare",
+      "text": "Calcolo del numero di animali, potenza statistica e randomizzazione dei gruppi."
+    },
+    {
+      "title": "Un rapporto completo",
+      "text": "Esportazione Word ed Excel, riferimenti dei metodi e lista di controllo prima della pubblicazione."
+    }
     ],
     "compareCaption": "Confronto tra l'approccio abituale e ANOVALIS",
     "compareNeed": "Ciò di cui il ricercatore ha bisogno",
@@ -506,14 +551,14 @@ const it: Messages = {
       "Condizioni di applicazione verificate",
       "Paragrafo Metodi scritto",
       "Figura e didascalia coerenti",
-      "Collegamento con i campioni del laboratorio"
+      "Rapporto Word e risultati Excel"
     ],
     "loaderTitle": "La schermata di avvio di ANOVALIS.",
-    "loaderLead": "Mentre si carica il motore statistico, la A si disegna, le barre salgono e i punti si allineano sulla loro retta.",
+    "loaderLead": "Mentre si carica il motore statistico, la A si disegna, le barre salgono, poi l'orbita si chiude.",
     "loaderHint": "Usa «Riproduci» per rivedere l'animazione.",
     "loaderFrame": "Schermata di avvio animata di ANOVALIS",
     "roadmapTitle": "A che punto è ANOVALIS.",
-    "roadmapLead": "Il capitolato è scritto. Un prototipo convaliderà poi il motore di calcolo, prima dei test in laboratorio.",
+    "roadmapLead": "Il prototipo funziona: test, regressioni, sopravvivenza, figure e rapporto. Sarà testato in laboratorio prima della commercializzazione.",
     "roadmapCta": "Dai il tuo parere",
     "roadmap": [
       "Capitolato",
@@ -566,8 +611,8 @@ const it: Messages = {
     journeyTitle: "Dal quaderno di laboratorio a una gamma completa.",
     journey: [
       { when: "Ieri", title: "Quaderni e fogli di calcolo", text: "Le informazioni si disperdono, le etichette sbiadiscono, la tracciabilità dipende dalla memoria del team." },
-      { when: "Oggi", title: "CELLAR", text: "Un primo software per la crioconservazione: ogni fiala ha un ingresso, una posizione e un archivio." },
-      { when: "Domani", title: "La gamma CYTOVEX", text: "RÉACTALIS per le scorte, ANOVALIS per la statistica, poi strumenti e dati: software che condividono la stessa ergonomia e gli stessi permessi." },
+      { when: "Oggi", title: "CELLAR e tre prototipi", text: "CELLAR è in test in laboratorio. RÉACTALIS per le scorte, ANOVALIS per la statistica e PROTOCALIS per i protocolli funzionano già come prototipi." },
+      { when: "Domani", title: "La gamma CYTOVEX", text: "Strumenti e dati si aggiungeranno alla gamma: software che condividono la stessa ergonomia e gli stessi permessi." },
     ],
     valuesTitle: "Cinque impegni, in ogni software.",
     valuesLabel: "I nostri impegni",
@@ -640,7 +685,7 @@ const it: Messages = {
       },
       {
         q: "Quali strumenti supporta CELLAR?",
-        a: "I contenitori di azoto liquido (fase liquida o vapore) e i congelatori a −80 °C e −20 °C, con i loro rack, canister e scatole 9×9 o 10×10.",
+        a: "I contenitori di azoto liquido (fase liquida o vapore) e i congelatori a −80 °C e −20 °C, con i loro rack, canister e scatole 5×5, 9×9 o 10×10.",
       },
       {
         q: "Più persone possono usare CELLAR?",
@@ -744,6 +789,156 @@ const it: Messages = {
     "emailPending": "L'indirizzo e-mail di contatto sarà pubblicato qui a breve.",
     "githubPolicy": "Informativa sulla privacy di GitHub",
     "updated": "Ultimo aggiornamento:"
+  },
+  protocalis: {
+    "kicker": "Il software CYTOVEX dei protocolli",
+    "title1": "Il tuo esperimento, ",
+    "titleAccent": "disegnato",
+    "title2": " e scritto nello stesso momento.",
+    "lead": "PROTOCALIS trasforma i passaggi di un esperimento in uno schema, un protocollo e una scheda da bancone. Modifichi un passaggio e tutto il resto si aggiorna.",
+    "seeDemo": "Provare un protocollo",
+    "symbolAlt": "Simbolo PROTOCALIS: un documento con un diagramma di flusso, circondato da un'orbita blu e corallo",
+    "chipDay": "Calendario dell'esperimento",
+    "chipPlate": "96 pozzetti",
+    "chipPlateLabel": "Mappa della piastra",
+    "problemTitle": "Un protocollo non dovrebbe vivere in tre file.",
+    "problemLead": "Lo schema in una presentazione, i passaggi in un documento, i calcoli in un angolo del quaderno: alla minima modifica, nulla corrisponde più.",
+    "problems": [
+      {
+        "title": "Schemi da rifare",
+        "text": "Spostare un'iniezione di un giorno obbliga a ridisegnare tutta la figura."
+      },
+      {
+        "title": "Versioni che divergono",
+        "text": "Ognuno tiene la sua copia del protocollo e nessuno sa quale sia quella giusta."
+      },
+      {
+        "title": "Calcoli dell'ultimo minuto",
+        "text": "Diluizioni, mix e dosi si rifanno a mano, proprio quando un errore costa di più."
+      }
+    ],
+    "flowTitle": "Dall'idea al bancone, in cinque passaggi.",
+    "flowLead": "PROTOCALIS accompagna l'esperimento dalla prima bozza ai risultati.",
+    "flow": [
+      {
+        "title": "Modello",
+        "text": "Un modello di partenza, un vecchio protocollo o una pagina bianca"
+      },
+      {
+        "title": "Passaggi",
+        "text": "Giorno, durata, temperatura, dose: solo i campi utili"
+      },
+      {
+        "title": "Schema",
+        "text": "Disegnato automaticamente, modificabile con un clic"
+      },
+      {
+        "title": "Bancone",
+        "text": "Un passaggio alla volta, in grande, con i suoi timer"
+      },
+      {
+        "title": "Risultati",
+        "text": "Foto, scostamenti dal protocollo e paragrafo Metodi"
+      }
+    ],
+    "demoTitle": "Cambia un passaggio, il protocollo segue.",
+    "demoLead": "Un esperimento di esempio, in versione semplificata. Clicca su un passaggio dello schema e regola il suo valore: il calendario e il testo si aggiornano.",
+    "demo": {
+      "caption": "Dimostrazione semplificata: trasfezione di un siRNA",
+      "day": "Giorno {n}",
+      "less": "Diminuire",
+      "more": "Aumentare",
+      "protocol": "Protocollo redatto",
+      "steps": [
+        {
+          "name": "Seminare",
+          "param": "Cellule per pozzetto",
+          "text": "Seminare {n} cellule HeLa per pozzetto in una piastra da 24 pozzetti."
+        },
+        {
+          "name": "Trasfettare",
+          "param": "siRNA (nM)",
+          "text": "Trasfettare il siRNA a {n} nM mediante lipofezione."
+        },
+        {
+          "name": "Incubare",
+          "param": "Durata (h)",
+          "text": "Incubare per {n} h a 37 °C, 5% di CO₂."
+        },
+        {
+          "name": "Estrarre l'RNA",
+          "param": "Tampone di lisi (µL)",
+          "text": "Lisare le cellule in {n} µL di tampone, poi estrarre l'RNA."
+        },
+        {
+          "name": "RT-qPCR",
+          "param": "Cicli",
+          "text": "Misurare il silenziamento del gene mediante RT-qPCR, {n} cicli."
+        }
+      ]
+    },
+    "featuresTitle": "Tutto ciò che serve attorno a un esperimento.",
+    "features": [
+      {
+        "title": "Uno schema sempre aggiornato",
+        "text": "I passaggi si ordinano per giorno e la figura si esporta in qualità da pubblicazione."
+      },
+      {
+        "title": "Un protocollo redatto",
+        "text": "Materiale, svolgimento e paragrafo Metodi, in francese e in inglese, con esportazione Word."
+      },
+      {
+        "title": "Mappe delle piastre",
+        "text": "Da 6 a 384 pozzetti, con diluizioni seriali, schemi qPCR e file per gli strumenti."
+      },
+      {
+        "title": "I calcoli integrati",
+        "text": "Diluizioni, soluzioni, mix, semina e dosi, riportati nel passaggio corrispondente."
+      },
+      {
+        "title": "Il monitoraggio degli animali",
+        "text": "Gruppi, randomizzazione, peso, volume tumorale ed endpoint umanitari, con le loro curve."
+      },
+      {
+        "title": "La modalità bancone",
+        "text": "Su tablet, un passaggio alla volta, con timer, note e foto."
+      },
+      {
+        "title": "Una libreria di disegni",
+        "text": "Più di 1.200 disegni liberi di cellule, strumenti e animali, con crediti automatici."
+      },
+      {
+        "title": "Il lavoro di squadra",
+        "text": "Commenti, revisione, approvazione e confronto delle versioni di un protocollo."
+      },
+      {
+        "title": "Collegato alla gamma",
+        "text": "Legge i lotti di RÉACTALIS e i campioni di CELLAR, senza mai modificarli."
+      }
+    ],
+    "compareCaption": "Confronto tra file separati e PROTOCALIS",
+    "compareNeed": "Di cosa ha bisogno il ricercatore",
+    "compareOld": "File separati",
+    "compareRows": [
+      "Schema e testo sempre coerenti",
+      "Calcoli collegati ai passaggi",
+      "Scostamenti dal protocollo conservati",
+      "Versioni confrontate e approvate",
+      "Paragrafo Metodi redatto"
+    ],
+    "loaderTitle": "La schermata di avvio di PROTOCALIS.",
+    "loaderLead": "Mentre l'applicazione legge i tuoi esperimenti, il documento si disegna, il diagramma si costruisce e l'orbita si chiude.",
+    "loaderHint": "Usa «Riproduci» per rivedere l'animazione.",
+    "loaderFrame": "Schermata di avvio animata di PROTOCALIS",
+    "roadmapTitle": "A che punto è PROTOCALIS.",
+    "roadmapLead": "Il prototipo copre già tutto il percorso di un esperimento. Sarà testato in laboratorio prima della commercializzazione.",
+    "roadmapCta": "Partecipare ai test",
+    "roadmap": [
+      "Capitolato",
+      "Prototipo",
+      "Fase di test in laboratorio",
+      "Commercializzazione"
+    ]
   },
 };
 

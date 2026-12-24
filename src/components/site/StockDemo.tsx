@@ -84,7 +84,7 @@ export function StockDemo() {
         ))}
       </div>
 
-      <div className="overflow-x-auto">
+      <div className="relative overflow-x-auto">
         <table className="w-full min-w-[640px] text-left text-sm">
           <thead>
             <tr className="border-y border-line text-xs uppercase tracking-wide text-slate">

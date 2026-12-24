@@ -11,7 +11,10 @@ import {
   ListOrdered,
   MapPin,
   PackageX,
+  ScanBarcode,
   Search,
+  ShieldAlert,
+  ShoppingCart,
   Tag,
   TriangleAlert,
 } from "lucide-react";
@@ -92,7 +95,7 @@ function Reactalis() {
       <FeaturesSection
         title={r.featuresTitle}
         features={r.features}
-        icons={[ListOrdered, TriangleAlert, AlarmClock, Boxes, History, HardDrive]}
+        icons={[ListOrdered, TriangleAlert, AlarmClock, Boxes, History, HardDrive, ScanBarcode, ShoppingCart, ShieldAlert]}
         accent={ACCENT}
         compare={{ caption: r.compareCaption, need: r.compareNeed, old: r.compareOld, name: "RÉACTALIS", rows: r.compareRows }}
       />

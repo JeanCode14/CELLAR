@@ -16,7 +16,7 @@ import {
   TestTubeDiagonal,
   X,
 } from "lucide-react";
-import logo from "@/assets/cellar_symbol.webp";
+import logo from "@/assets/cellar_symbol.svg";
 import { ClipTour } from "@/components/site/ClipTour";
 import { CryoBox } from "@/components/site/CryoBox";
 import { NetworkField } from "@/components/site/NetworkField";
@@ -79,7 +79,7 @@ function Cellar() {
             <img
               src={logo}
               alt={c.logoAlt}
-              className="float relative w-full p-8 drop-shadow-[0_20px_50px_rgba(106,168,222,.35)]"
+              className="float relative w-full p-16 drop-shadow-[0_20px_50px_rgba(106,168,222,.35)]"
             />
             <div className="glass-dark float absolute left-0 top-[12%] hidden rounded-2xl border border-white/10 px-4 py-3 [animation-delay:-2s] sm:block">
               <p className="font-mono text-lg font-medium text-cellar">−196 °C</p>

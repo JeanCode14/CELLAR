@@ -11,9 +11,10 @@ import { useT } from "@/i18n";
 const CENTER = { x: 300, y: 250 };
 const POS: Record<string, { x: number; y: number }> = {
   cellar: { x: 474, y: 92 },
-  reactalis: { x: 522, y: 334 },
-  anovalis: { x: 96, y: 300 },
-  equip: { x: 312, y: 452 },
+  reactalis: { x: 498, y: 292 },
+  protocalis: { x: 400, y: 456 },
+  anovalis: { x: 104, y: 300 },
+  equip: { x: 204, y: 462 },
   data: { x: 126, y: 82 },
 };
 
@@ -22,7 +23,7 @@ export function SuiteNetwork() {
   const t = useT();
 
   return (
-    <svg viewBox="0 0 600 540" className="h-auto w-full max-w-[560px]" role="img" aria-labelledby="net-title">
+    <svg viewBox="0 0 600 566" className="h-auto w-full max-w-[560px]" role="img" aria-labelledby="net-title">
       <title id="net-title">{t.network.title}</title>
       <defs>
         <radialGradient id="net-glow">
