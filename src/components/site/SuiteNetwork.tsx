@@ -93,10 +93,10 @@ export function SuiteNetwork() {
                 {app.icon && (
                   <image
                     href={app.icon}
-                    x={p.x - (46)}
-                    y={p.y - (46)}
-                    width={92}
-                    height={92}
+                    x={p.x - 52}
+                    y={p.y - 52}
+                    width={104}
+                    height={104}
                     clipPath={`url(#net-clip-${app.id})`}
                   />
                 )}
