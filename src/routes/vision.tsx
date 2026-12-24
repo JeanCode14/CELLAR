@@ -272,7 +272,7 @@ function Vision() {
               <div className="relative flex items-center gap-3 sm:gap-4 md:gap-6">
                 <img src={symbol} alt="" className="h-11 w-11 shrink-0 sm:h-14 sm:w-14 md:h-16 md:w-16" />
                 <span className="hidden h-px w-6 shrink-0 bg-gradient-to-r from-teal to-white/20 sm:block md:w-10" />
-                <ul className="grid min-w-0 flex-1 grid-cols-3 gap-3 sm:grid-cols-6 sm:gap-2">
+                <ul className="grid min-w-0 flex-1 grid-cols-3 gap-x-3 gap-y-7">
                   {suiteApps.map((app, i) => (
                     <li key={app.id} className="flex flex-col items-center gap-2" style={{ animationDelay: `${i * 120}ms` }}>
                       <AppMark app={app} className="float h-8 w-8 text-xs sm:h-10 sm:w-10 sm:text-sm md:h-12 md:w-12" />
