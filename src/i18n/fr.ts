@@ -571,7 +571,7 @@ const fr = {
   },
   clips: {
     label: "Extraits de CELLAR",
-    note: "Extraits de la vidéo de présentation de CELLAR, en accéléré ×1,5.",
+    note: "Filmé dans CELLAR, avec les données d'un laboratoire fictif.",
     items: [
       { title: "Visualiser ses cuves", text: "Tableau de bord, occupation de chaque cuve, racks et boîtes en un coup d'œil." },
       { title: "Enregistrer une ampoule", text: "Lignée, passage, date et responsable : l'ampoule prend sa place dans la boîte." },

@@ -569,7 +569,7 @@ const de: Messages = {
   },
   clips: {
     label: "Ausschnitte aus CELLAR",
-    note: "Ausschnitte aus dem CELLAR-Präsentationsvideo, 1,5-fach beschleunigt.",
+    note: "In CELLAR aufgenommen, mit den Daten eines fiktiven Labors.",
     items: [
       { title: "Tanks im Blick", text: "Dashboard, Belegung jedes Tanks, Racks und Boxen auf einen Blick." },
       { title: "Eine Ampulle erfassen", text: "Zelllinie, Passage, Datum und verantwortliche Person: Das Röhrchen findet seinen Platz in der Box." },

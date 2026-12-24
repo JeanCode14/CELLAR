@@ -569,7 +569,7 @@ const es: Messages = {
   },
   clips: {
     label: "Fragmentos de CELLAR",
-    note: "Extractos del vídeo de presentación de CELLAR, acelerados ×1,5.",
+    note: "Grabado en CELLAR, con los datos de un laboratorio ficticio.",
     items: [
       { title: "Ver sus tanques", text: "Panel, ocupación de cada tanque, racks y cajas de un vistazo." },
       { title: "Registrar una ampolla", text: "Línea, pase, fecha y responsable: la ampolla ocupa su lugar en la caja." },

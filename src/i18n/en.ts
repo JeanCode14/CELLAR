@@ -569,7 +569,7 @@ const en: Messages = {
   },
   clips: {
     label: "CELLAR clips",
-    note: "Excerpts from the CELLAR presentation video, sped up ×1.5.",
+    note: "Filmed in CELLAR, with data from a fictional laboratory.",
     items: [
       { title: "View your tanks", text: "Dashboard, occupancy of each tank, racks and boxes at a glance." },
       { title: "Register a vial", text: "Cell line, passage, date and owner: the vial takes its place in the box." },

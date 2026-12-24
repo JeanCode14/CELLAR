@@ -569,7 +569,7 @@ const it: Messages = {
   },
   clips: {
     label: "Estratti di CELLAR",
-    note: "Estratti del video di presentazione di CELLAR, accelerati ×1,5.",
+    note: "Filmato in CELLAR, con i dati di un laboratorio fittizio.",
     items: [
       { title: "Visualizzare i contenitori", text: "Dashboard, occupazione di ogni contenitore, rack e scatole a colpo d'occhio." },
       { title: "Registrare una fiala", text: "Linea, passaggio, data e responsabile: la fiala prende il suo posto nella scatola." },
